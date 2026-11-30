@@ -83,9 +83,7 @@ not require 5,000/day.**
   already-scraped places).
 - **The winning recipe (Nov 4–14, all positives). Restored Nov 21 — do not drift. No filter may
   be added that did not exist then without Neal's say-so.**
-  - **Leads:** Google Maps "deck builder" + "deck contractor" in affluent counties. Rating ≥ 4.3,
-    20+ reviews (Claude's filter, Nov 19 — ~18% of the winning pool was below it; all positives
-    above), real site, no chain/supplier/franchise. **Do not require "deck" in the homepage
+  - **Leads:** Google Maps "deck builder" + "deck contractor" in affluent counties. No star/review minimum (Claude's 4.3/20 filter removed by Neal, Nov 30), real site, no chain/supplier/franchise. **Do not require "deck" in the homepage
     title, and do not restrict Apify to the "deck builder" category** — the winning deck pool was
     only ~60% Google "Deck builder"; ~40% were general contractors, construction and fence
     companies that build decks (positives G&J General Contractors, MAC Home Pros). Rule: category
@@ -138,6 +136,17 @@ not require 5,000/day.**
 - **Model calls go in n8n HTTP nodes**, not Code nodes — 60s limit kills them silently.
 - **Check `campaign_lead_stats.notStarted` before judging performance.** A dry list looks
   identical to a paused campaign in reports.
+
+## WINNING-PERIOD SCRAPING RESTORED (Neal, Nov 30) — overrides the Nov 26 lead supply system below
+- Source Google Maps; scraper compass (`compass~crawler-google-places`); deck phrases "deck builder" + "deck contractor" only;
+  hardscape phrases "hardscaping contractor" + "paver patio contractor" (what Nov 3-5 actually used); areas = the ORIGINAL
+  48 deck / 51 hardscape counties (list: `early_inputs.json` / the Oct 31-Nov 5 compass runs); NO star or review minimum;
+  random sending order (no best-first). Filters: real website, no chains/suppliers/franchises, "Deck builder" category or
+  other contractor categories whose own site shows deck work; published emails only; Reoon keep safe/catch-all/role.
+- First source = the already-paid Oct 31-Nov 5 winning datasets ($0): 1,942 deck + 2,552 hardscape places never emailed (Nov 30).
+- The daily santamaria scrape task (trig_01Aupstn56QqERvg1DFDoXVs) is DISABLED. Do not re-enable without Neal.
+- Hardscape W1-B Email 1 must open with a real Google review quote (as Bill's did); never the "X stars across Y reviews" fallback.
+- Mortgage: Neal wants it removed completely (pause 4327390 + 4452197 incl. follow-ups; update fo_campaign_expected first).
 
 ## Lead supply system (Nov 26) — scrape daily, never pay twice, warn early
 

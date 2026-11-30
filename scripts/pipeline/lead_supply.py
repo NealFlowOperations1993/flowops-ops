@@ -19,8 +19,8 @@ API = 'https://api.apify.com/v2'
 BUFFER_USD = 2.0                                  # never spend the last $2 of the cycle (Neal, Nov 26)
 FRONT = 0.30                                      # spend up to 30% of what's left each day (front-loaded), never less than the even pace
 SPLIT = {'deck': 0.85, 'hardscape': 0.15}
-TERMS = {'deck': ['deck builder', 'deck contractor', 'deck company', 'deck installer'],   # last two added Nov 26 (Neal); drop if usable-per-$ is clearly worse
-         'hardscape': ['hardscape contractor', 'paver installer']}
+TERMS = {'deck': ['deck builder', 'deck contractor'],   # Nov 4-14 winning phrases only (Neal, Nov 30)
+         'hardscape': ['hardscaping contractor', 'paver patio contractor']}   # the phrases actually used Nov 3-5
 PER_QUERY = 60                                    # places per search (excluded places don't count or cost)
 COST_PER_PLACE = 0.001
 LOG_HOOK = 'https://exaltisgroup.app.n8n.cloud/webhook/fo-supply-log-7q2k'
@@ -220,7 +220,7 @@ def screen(W, idx_path, dnc_path):
         for x in raw:
             if x['permanentlyClosed']: rej['closed'] += 1; continue
             if (x['countryCode'] or 'US') != 'US': rej['not US'] += 1; continue
-            if (x['totalScore'] or 0) < 4.3 or (x['reviewsCount'] or 0) < 20: rej['rating<4.3 or <20 reviews'] += 1; continue
+            # No star/review minimum (winning period had none; Neal, Nov 30).
             w = x.get('website') or ''
             if not w or site_skip({'website': norm_url(w), 'title': x['title'] or '', 'cat': x['categoryName']}, niche): rej['no real website'] += 1; continue
             if CHAIN.search(x['title'] or ''): rej['chain'] += 1; continue
@@ -309,7 +309,7 @@ def screen(W, idx_path, dnc_path):
             for k_ in keep:
                 E.add(k_['email']); C.add(ck(k_['company'])) if len(ck(k_['company'] or '')) >= 5 else None
                 D.add(host_dom(k_['website']).replace('www.', '')); ph(k_['phone']) and PH.add(ph(k_['phone']))
-            keep.sort(key=lambda z: (0 if (z['categoryName'] == 'Deck builder' and (z['reviews'] or 0) >= 35) else 1 if (z['reviews'] or 0) >= 35 else 2))
+            __import__('random').shuffle(keep)  # random order, as in Nov 4-14 (Neal, Nov 30)
         tag = 'DECK' if niche == 'deck' else 'HARDSCAPE'
         out = os.path.join(os.path.dirname(PIPE), '..', f'REOON_GM_{date}_{tag}.csv')
         with open(os.path.abspath(out), 'w') as f:

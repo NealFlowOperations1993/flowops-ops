@@ -70,7 +70,7 @@ if stage=='pull':
         if pid in seen: rej[(n,'already scraped before')]+=1; continue
         if x.get('permanentlyClosed') or x.get('temporarilyClosed'): rej[(n,'closed')]+=1; continue
         if (x.get('countryCode') or 'US')!='US': rej[(n,'not US')]+=1; continue
-        if (x.get('totalScore') or 0)<4.3 or (x.get('reviewsCount') or 0)<20: rej[(n,'rating<4.3 or <20 reviews')]+=1; continue
+        # No star/review minimum: the Nov 4-14 winning pool had none (Neal, Nov 30).
         w=x.get('website') or ''
         if not w or site_skip({'website':norm_url(w),'title':x.get('title') or '','cat':x.get('categoryName')},n): rej[(n,'no real website/platform')]+=1; continue
         if CHAIN.search(x.get('title') or ''): rej[(n,'chain/bank/national')]+=1; continue
@@ -134,6 +134,6 @@ elif stage=='eval':
               'source_url':f"https://www.google.com/maps/place/?q=place_id:{x['placeId']}",'searchString':x.get('searchString'),'email_found_on':r.get('source_url'),
               'owner_name':fn if oe else '','owner_evidence':oe,'score':min(sc,10),'signals':sigs,'rating':x.get('totalScore'),'reviews':rc,
               'homepage_title':html.unescape(pg.get('title') or ''),'meta_description':html.unescape(pg.get('desc') or ''),'h1':''})
-        keep.sort(key=lambda z:(z['niche']=='deck' and z['categoryName']!='Deck builder',-z['score']))
+        __import__('random').shuffle(keep)  # random order, as in Nov 4-14 (Neal, Nov 30)
         out[n]=keep; print(n,'keep',len(keep)); [print('    ',k,v) for k,v in rej.most_common()]
     json.dump(out,open(os.path.join(W,'keep.json'),'w'),indent=1)
