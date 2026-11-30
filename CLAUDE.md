@@ -137,6 +137,23 @@ not require 5,000/day.**
 - **Check `campaign_lead_stats.notStarted` before judging performance.** A dry list looks
   identical to a paused campaign in reports.
 
+## NEW STRATEGY (Neal, Nov 30) — supersedes the winning-period setup below
+- ALL campaigns PAUSED Nov 30 ~09:47 UTC (4585882, 4336994, 4336993, 4315253-6). Warmup untouched. Campaign Guard stays unpublished.
+- Test: 3 variables, equal split across every cell: lead source (Apify Google Maps / Apollo) x niche (Hardscape, Deck,
+  General Contractors, Broad Home Services incl. commercial cleaning) x copy (A = ask for a call, B = offer their own tool).
+  Neal wants source and niche separable, so each niche is sourced from BOTH Apify and Apollo (16 equal cells).
+- Apollo: separate FlowOps Apollo account (never Eesha's), same method as Eesha's Batch 1 (verified emails only, one person
+  per company, owner titles first, Reoon keep safe). Neal buys the cheapest monthly plan; never buy credits without his OK.
+- Copy A (call): personal line for EVERY lead (their website project or a real Google review), niche pain line, then
+  "We build AI-powered marketing systems ... We've generated over $20M in jobs for our clients." (Neal: proven, keep).
+  No link in Email 1; booking link only after a yes.
+- Copy B (tool): same personal line + pain question, free tool offer, "Want me to send it over?". No link in Email 1.
+  Email 2 carries the link to their own branded tool (Neal's call), says why it fixes the pain we named and how it is
+  built for their business. Keep proven lines ("It takes about a minute to try").
+- GC and Broad Home Services hooks come ONLY from researched owner pain (docs/voc/VOC_owner_gc_homeservices.md).
+  Commercial cleaning needs a new tool for Copy B.
+- Find a first name for as many leads as possible (site About/Team pages, Google review replies, licence records).
+
 ## WINNING-PERIOD SCRAPING RESTORED (Neal, Nov 30) — overrides the Nov 26 lead supply system below
 - Source Google Maps; scraper compass (`compass~crawler-google-places`); deck phrases "deck builder" + "deck contractor" only;
   hardscape phrases "hardscaping contractor" + "paver patio contractor" (what Nov 3-5 actually used); areas = the ORIGINAL
