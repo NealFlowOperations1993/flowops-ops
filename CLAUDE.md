@@ -144,7 +144,8 @@ not require 5,000/day.**
   Neal wants source and niche separable, so each niche is sourced from BOTH Apify and Apollo (16 equal cells).
 - Apollo: separate FlowOps Apollo account (never Eesha's), same method as Eesha's Batch 1 (verified emails only, one person
   per company, owner titles first, Reoon keep safe). Neal buys the cheapest monthly plan; never buy credits without his OK.
-- Copy A (call): personal line for EVERY lead (their website project or a real Google review), niche pain line, then
+- Personal line for every lead where one can be found; otherwise SEND ANYWAY with a generic fallback line (Neal: don't waste credits).
+- Copy A (call): personal line (their website project or a real Google review), niche pain line, then
   "We build AI-powered marketing systems ... We've generated over $20M in jobs for our clients." (Neal: proven, keep).
   No link in Email 1; booking link only after a yes.
 - Copy B (tool): same personal line + pain question, free tool offer, "Want me to send it over?". No link in Email 1.
