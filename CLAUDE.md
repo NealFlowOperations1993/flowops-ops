@@ -146,7 +146,11 @@ not require 5,000/day.**
 - First source = the already-paid Oct 31-Nov 5 winning datasets ($0): 1,942 deck + 2,552 hardscape places never emailed (Nov 30).
 - The daily santamaria scrape task (trig_01Aupstn56QqERvg1DFDoXVs) is DISABLED. Do not re-enable without Neal.
 - Hardscape W1-B Email 1 must open with a real Google review quote (as Bill's did); never the "X stars across Y reviews" fallback.
-- Mortgage: Neal wants it removed completely (pause 4327390 + 4452197 incl. follow-ups; update fo_campaign_expected first).
+- Mortgage AND Wealth removed completely (Neal, Nov 30): pause 4327390, 4452197, 4327600 incl. follow-ups.
+  Campaign Guard TaS4QljV4fLfDMd7 was UNPUBLISHED Nov 30 so it can't re-activate them. Before re-publishing it, set
+  fo_campaign_expected rows 3, 4, 7 to status PAUSED (no MCP row-update tool: use a temp workflow).
+- Deck Email 1 (Neal, Nov 30): 80% the exact no-personal-line winning mix; 20% the Nov 4-14 personal-line version
+  ("saw ... on your website" / "saw X's review ..."), subject "that <project>" (build_w.py variant S).
 
 ## Lead supply system (Nov 26) — scrape daily, never pay twice, warn early
 
