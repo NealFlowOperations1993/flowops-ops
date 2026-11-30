@@ -149,11 +149,12 @@ not require 5,000/day.**
 - Mortgage AND Wealth removed completely (Neal, Nov 30): pause 4327390, 4452197, 4327600 incl. follow-ups.
   Campaign Guard TaS4QljV4fLfDMd7 was UNPUBLISHED Nov 30 so it can't re-activate them. Before re-publishing it, set
   fo_campaign_expected rows 3, 4, 7 to status PAUSED (no MCP row-update tool: use a temp workflow).
-- Live settings set Nov 30 (Neal): W3 Deck 70 new/day, ALL 7 DAYS (Neal: send weekends too), 8 AM-1 PM CT;
-  W1-B Hardscape 20/day, all 7 days, 8 AM-1 PM CT;
+- Live settings set Nov 30 (Neal): W3 Deck 125 new/day (top of the winning range), ALL 7 DAYS (Neal: send weekends too),
+  8 AM-1 PM CT; W1-B Hardscape 58/day (the winning batch size), all 7 days, 8 AM-1 PM CT. All 177 queued W1-B leads got a
+  real 5-star Google review quote as personal_line (compass reviews, $1.27) — no star-count fallbacks left;
   W2 Mortgage + W2 Wealth PAUSED. fo_campaign_expected still shows the OLD values (rows 1, 2, 3, 7): update them before
-  re-publishing Campaign Guard. Deck had 0 sendable leads Nov 27-30 (priority drip in n8n stopped): 140 random held leads
-  released Nov 30; 539 more held leads have winning copy + Google Maps (reserve); 99 held are YellowPages/old copy: never release.
+  re-publishing Campaign Guard. Deck had 0 sendable leads Nov 27-30 (priority drip in n8n stopped): 230 random held leads
+  released Nov 30; 449 more held leads have winning copy + Google Maps (reserve); 99 held are YellowPages/old copy: never release.
 - Deck Email 1 (Neal, Nov 30): 80% the exact no-personal-line winning mix; 20% the Nov 4-14 personal-line version
   ("saw ... on your website" / "saw X's review ..."), subject "that <project>" (build_w.py variant S).
 
