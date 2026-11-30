@@ -149,7 +149,8 @@ not require 5,000/day.**
 - Mortgage AND Wealth removed completely (Neal, Nov 30): pause 4327390, 4452197, 4327600 incl. follow-ups.
   Campaign Guard TaS4QljV4fLfDMd7 was UNPUBLISHED Nov 30 so it can't re-activate them. Before re-publishing it, set
   fo_campaign_expected rows 3, 4, 7 to status PAUSED (no MCP row-update tool: use a temp workflow).
-- Live settings set Nov 30 (Neal): W3 Deck 70 new/day, Mon-Sat, 8 AM-1 PM CT; W1-B Hardscape 20/day, Mon-Sat, 8-11 AM CT;
+- Live settings set Nov 30 (Neal): W3 Deck 70 new/day, ALL 7 DAYS (Neal: send weekends too), 8 AM-1 PM CT;
+  W1-B Hardscape 20/day, all 7 days, 8 AM-1 PM CT;
   W2 Mortgage + W2 Wealth PAUSED. fo_campaign_expected still shows the OLD values (rows 1, 2, 3, 7): update them before
   re-publishing Campaign Guard. Deck had 0 sendable leads Nov 27-30 (priority drip in n8n stopped): 140 random held leads
   released Nov 30; 539 more held leads have winning copy + Google Maps (reserve); 99 held are YellowPages/old copy: never release.
