@@ -1,5 +1,6 @@
 # Build Smartlead custom fields + tool_prospects insert for a batch, with the WINNING Email 1 MIX (Nov 21):
-#   deck: 40% J "price shoppers", 20% Q "quick question", 20% W "I'm just wondering" (project planner), 20% T "two homeowners".
+#   deck (Neal, Nov 30): 80% = winning no-personal-line mix (40% J "price shoppers", 20% Q, 20% W, 20% T);
+#   20% = S, the Nov 4-14 personal-line version ("saw ... on your website / saw X's review ..."), subject "that <project>".
 #   Email 2 = "Bumping this up. Want me to send the <tool> over? It takes about a minute to try." (NO link). Email 3 = breakup with link.
 # Usage: python3 build_w.py <workdir> BATCH[,BATCH2] ['["email-to-drop", ...]']
 #   reads <workdir>/pre_<BATCH>.json (fields: email, co, fn, website, city, state, phone, placeId, source_url, rating, reviews,
@@ -21,7 +22,7 @@ def slug(co):
     taken.add(s); return s
 short=lambda: ''.join(random.choice(string.ascii_lowercase) for _ in range(6))
 num=lambda v: ('%g'%v) if isinstance(v,(int,float)) else str(v)
-def deck_fields(co,fn,slug_,v):
+def deck_fields(co,fn,slug_,v,pl='',proj=''):
     poss=co+("'" if co.endswith('s') else "'s")
     tool='deck-project-planner' if v=='W' else 'deck-price-range'
     tname='project planner' if v=='W' else 'deck designer'
@@ -35,6 +36,9 @@ def deck_fields(co,fn,slug_,v):
     elif v=='W':
         subj=f"new clients for {co}"
         body=(f"Hi {fn}, " if fn else "Hi there, ")+f"I'm just wondering - how does {co} decide which deck estimates are worth the drive?<br><br>We built a project planner that gives you the homeowner's budget, timeline, HOA status and yard photos before you go, with {poss} name on it.<br><br>Would a quick call next Tuesday or Wednesday work?"
+    elif v=='S':   # Nov 4-14 personal-line version (20% of deck, Neal Nov 30): pl = what we saw, e.g. "saw Jennifer's review about ..."
+        subj=f"that {proj}"
+        body=(f"{fn} - " if fn else "Hi there - ")+f"{pl}<br><br>Is it frustrating when price shoppers reduce that kind of craftsmanship to {Q}what's your cheapest price?{QE}<br><br>We built a deck designer for {co}. Homeowners explore boards, colors and railings, see a price range, and send you their choices with the request.<br><br>Something specific to discuss, not just {Q}I want a deck.{QE}<br><br>Could I show you how it works?"
     else:
         subj='the price shopper vs. the $25k buyer'
         body=(f"{fn} - " if fn else "Hi there - ")+f"two homeowners call you today. One is {Q}just getting prices.{QE} The other already picked composite boards, a black railing and a $25k budget.<br><br>You'd drive to the second one first, right? Problem is, you can't tell them apart until you're standing in the yard.<br><br>We built a free deck designer for {co} that sorts them before you drive out: homeowners pick their design, see a price range, and send you the request with every choice attached.<br><br>Could I show you how it works?"
@@ -51,7 +55,12 @@ for b in batches:
         base={'source':'google_maps','segment':'affluent_county','placeId':r['placeId'],'source_url':r['source_url'],'rating':num(r.get('rating') or ''),'reviews':num(r.get('reviews') or ''),
               'lead_score':str(r.get('lead_score') or ''),'owner_name':fn,'owner_evidence':r.get('owner_evidence') or '','signals':r.get('signals') or ''}
         if n=='deck':
-            cf=dict(base,**deck_fields(co,fn,r['slug'],VAR[len(L)%10])); first=fn
+            pl=(r.get('personal_line') or '').strip(); proj=(r.get('project') or '').strip()
+            # 80% = the exact no-personal-line winning mix; 20% = personal line (only when we have a real, specific one)
+            nS=sum(1 for x in L if x['cf'].get('variant')=='S'); nO=len(L)-nS
+            if pl and proj and nS<0.2*(len(L)+1): v='S'
+            else: v=VAR[nO%10]   # keeps the 80% at exactly 40/20/20/20
+            cf=dict(base,**deck_fields(co,fn,r['slug'],v,pl,proj)); first=fn
         elif n=='mortgage':
             url=BASE+'mortgage-true-monthly/'+r['slug']; city=r['mcity']
             parts=[f"{fn}," if fn else "Hey there,",f"Right now, someone in {city} is getting pre-approved somewhere else.",
