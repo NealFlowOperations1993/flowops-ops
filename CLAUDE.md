@@ -155,6 +155,14 @@ not require 5,000/day.**
 - GC and Broad Home Services hooks come ONLY from researched owner pain (docs/voc/VOC_owner_gc_homeservices.md).
   Commercial cleaning needs a new tool for Copy B.
 - **Apify is shared (Dec 1 lesson):** other team sessions run actors on the same account via MCP (Nov 30: Instagram, FB ads, realtor scrapers ~$11). ALWAYS re-read /users/me/limits immediately before launching any run, never rely on an earlier balance. Dec 1 GC/home-services scrape: 10,067 places for $20.15, which pushed the cycle to $209.71 (over the $200 cap) because the balance had dropped since it was last read.
+- **T16 LAUNCHED Dec 1 (~07:10 UTC), first sends 8 AM CT.** 16 campaigns "T16 · <Niche> · <Source> · <A Call|B Tool> (Dec 1)":
+  deck apify A/B 4730021/4730029, deck apollo A/B 4730023/4730034, hardscape apify A/B 4730024/4730019, hardscape apollo A/B 4730025/4730031,
+  gc apify A/B 4730026/4730032, gc apollo A/B 4730027/4730022, hs apify A/B 4730020/4730028, hs apollo A/B 4730030/4730033.
+  Day 1 = exactly 13 leads per niche per source (A 7/B 6 alternating) = 26/niche, 104 total. All 20 inboxes on every campaign,
+  7 days 8-13 CT, cap 7/day, Email 2 after 5 days, stop on reply, 100% follow-up. Per-lead bodies in custom fields p_subject/p_body/e2_body.
+  Smartlead gateway ALLOW list now includes 4730019-4730034. Held deck leads (old 4336994) can NOT be re-uploaded (Smartlead refuses).
+  BEFORE Dec 6 (Copy B Email 2): build tools gc-project-planner, cleaning-cost-estimator, house-cleaning-estimator, plumbing-estimator
+  in Tool Studio (rows already in tool_prospects) and test every B link; deck/backyard/hvac links verified loading Dec 1.
 - Find a first name for as many leads as possible (site About/Team pages, Google review replies, licence records).
 
 ## WINNING-PERIOD SCRAPING RESTORED (Neal, Nov 30) — overrides the Nov 26 lead supply system below
