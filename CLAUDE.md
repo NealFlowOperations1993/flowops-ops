@@ -143,7 +143,8 @@ not require 5,000/day.**
   General Contractors, Broad Home Services incl. commercial cleaning) x copy (A = ask for a call, B = offer their own tool).
   Neal wants source and niche separable, so each niche is sourced from BOTH Apify and Apollo (16 equal cells).
 - Apollo: separate FlowOps Apollo account (never Eesha's), same method as Eesha's Batch 1 (verified emails only, one person
-  per company, owner titles first, Reoon keep safe). Neal buys the cheapest monthly plan; never buy credits without his OK.
+  per company, owner titles first). Reoon keep rule is the SAME for both sources: safe + catch_all (Neal, Dec 1), so source comparison is fair.
+- Equal testing is enforced at UPLOAD: each day every one of the 16 groups gets the same number of new leads = the smallest group's available count; surplus stays queued. Apollo credits shift toward niches that are behind (deck yields ~38% usable per unlock vs ~80% for others). Neal buys the cheapest monthly plan; never buy credits without his OK.
 - Personal line for every lead where one can be found; otherwise SEND ANYWAY with a generic fallback line (Neal: don't waste credits).
 - Copy A (call): personal line (their website project or a real Google review), niche pain line, then
   "We build AI-powered marketing systems ... We've generated over $20M in jobs for our clients." (Neal: proven, keep).
