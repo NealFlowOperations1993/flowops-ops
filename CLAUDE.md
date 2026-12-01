@@ -153,6 +153,7 @@ not require 5,000/day.**
   built for their business. Keep proven lines ("It takes about a minute to try").
 - GC and Broad Home Services hooks come ONLY from researched owner pain (docs/voc/VOC_owner_gc_homeservices.md).
   Commercial cleaning needs a new tool for Copy B.
+- **Apify is shared (Dec 1 lesson):** other team sessions run actors on the same account via MCP (Nov 30: Instagram, FB ads, realtor scrapers ~$11). ALWAYS re-read /users/me/limits immediately before launching any run, never rely on an earlier balance. Dec 1 GC/home-services scrape: 10,067 places for $20.15, which pushed the cycle to $209.71 (over the $200 cap) because the balance had dropped since it was last read.
 - Find a first name for as many leads as possible (site About/Team pages, Google review replies, licence records).
 
 ## WINNING-PERIOD SCRAPING RESTORED (Neal, Nov 30) — overrides the Nov 26 lead supply system below
