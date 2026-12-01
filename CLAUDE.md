@@ -254,3 +254,8 @@ cd ~/Desktop/flowops-assets && npx vercel@latest deploy --prod --yes
 Vercel auto-deploy on push is **not yet wired** — the Vercel account has no GitHub Login
 Connection (add at vercel.com/account/login-connections). Project is owned by the team
 `flow-operations`, not the personal account.
+- **Inbox starvation (Dec 1):** with all 20 inboxes on all 16 T16 campaigns (same schedule), Smartlead sent only from the 7 lowest-ID inboxes
+  (neal@/carly/john/mason/roddy@flowopsleadgen, nealt/ashley@flowoperations.org), one each per ~35-40 min burst; the other 13 sent 0.
+  Fix: spread inboxes across campaigns (never remove an inbox from a campaign where it already emailed a lead — follow-up threading).
+  Gateway vLADM6PiJ14ItZsv now allows ONE delete: detaching inboxes from T16 campaigns. Send window moved to 08:00-15:00 CT (Neal, Dec 1).
+  Hourly watchdog scheduled task trig_01CBTJ18tyT43HnQRYveQVsA (8:17 AM-3:17 PM CT) checks and fixes this automatically. Helpers: scripts/t16/.
