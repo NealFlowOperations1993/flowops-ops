@@ -143,7 +143,7 @@ not require 5,000/day.**
 - **Both copies follow Neal's 5 rules** (his own diction; first line = a real observation of their work / reviews / customers;
   a sender reflection right after; a niche pain line that follows from the first line; the offer line alludes to their desire).
   Copy A ends "Open to a short call about ...?"; Copy B offers their own branded tool ("I built a free <tool> for <Co>. ...")
-  and ends "Want me to send it over?" (no link in Email 1). Unreadable site = pain-point opening, never a claim about them.
+  and ends "Want me to send it over?" (no link in Email 1). Observation source order (Neal, Dec 2): customer reviews first (Google reviews in our already-paid Apify data, then Trustpilot, Yelp, Houzz, Angi, BBB, Facebook, Nextdoor, HomeAdvisor, Thumbtack, Porch via free page fetches), then a fact from their own site. Pain-point opening only when none of those exist, never a claim about them.
   Dec 2 examples + sources: https://claude.ai/artifact/SHEvDKJk9hx45ktQBJBWRm (helpers: scratchpad copyA/openings.py, copyB/b_open.py).
 - **Subject-line test:** every cell rotates three subjects evenly (custom field p_subject + subject_test):
   "that <their project>" (lowercase, taken from the opening's detail; fallback leads get the company subject),
