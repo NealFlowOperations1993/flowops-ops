@@ -5,3 +5,5 @@ date_ct,service,category,what,units,unit_label,usd,external_id
 2026-12-02,Lovable,tool building,New Niches tab build,7.6,credits,0.00,lovable:2026-12-02:new-niches
 2026-12-02,Lovable,tool building,Budget tab build,10,credits,0.00,lovable:2026-12-02:budget
 2026-12-02,Apollo,enrichment,T16 day-2 extra deck unlocks (DNC replacements),4,credits,0.10,apollo:2026-12-02:extra
+2026-12-02,Apollo,enrichment,T16 day-3 (Dec 3) Apollo unlocks,86,credits,2.24,apollo:2026-12-02:day3
+2026-12-02,Apollo,enrichment,T16 day-3 extra deck unlocks (deck-named companies),16,credits,0.42,apollo:2026-12-02:day3-deck
