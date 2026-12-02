@@ -137,6 +137,22 @@ not require 5,000/day.**
 - **Check `campaign_lead_stats.notStarted` before judging performance.** A dry list looks
   identical to a paused campaign in reports.
 
+## COPY + SUBJECT TEST (Neal, Dec 2) — applies to every T16 day from Dec 2
+- **Both copies follow Neal's 5 rules** (his own diction; first line = a real observation of their work / reviews / customers;
+  a sender reflection right after; a niche pain line that follows from the first line; the offer line alludes to their desire).
+  Copy A ends "Open to a short call about ...?"; Copy B offers their own branded tool ("I built a free <tool> for <Co>. ...")
+  and ends "Want me to send it over?" (no link in Email 1). Unreadable site = pain-point opening, never a claim about them.
+  Dec 2 examples + sources: https://claude.ai/artifact/SHEvDKJk9hx45ktQBJBWRm (helpers: scratchpad copyA/openings.py, copyB/b_open.py).
+- **Subject-line test:** every cell rotates three subjects evenly (custom field p_subject + subject_test):
+  "that <their project>" (lowercase, taken from the opening's detail; fallback leads get the company subject),
+  "new jobs for <Company>", and "quick question" (control). Evidence (Nov 4-Dec 1, 2,300+ first emails): "that <project>"
+  43% likely-human opens vs 14% for "price shoppers"; "new jobs/clients for <company>" had the best positive rate (2/296).
+  Attached teardowns (Pipeline, Leadbird, Invictus, Callbox) only agree on short, lowercase, specific; none had A/B data.
+  The 7 AM / 5 PM report shows opens + replies per subject ("Subject test" line). Judge winners on replies, then human opens.
+- **Old follow-up drip (Neal, Dec 2):** W3 Deck 4336994, W3 Hardscape 4336993, W1-B 4315256 ACTIVE again for follow-ups only.
+  200 released Dec 2; 1,199 paused in queue, released 200/day by scheduled task trig_01CMtZNtzmaCcxmK3gc4ie9F
+  (scripts/t16/drip.py + followup_drip.json). 176 never-emailed W1-B leads and all held leads stay PAUSED.
+
 ## SPEND CAP (Neal, Dec 2) — HARD LIMIT, applies to every session
 - **$25 per day (Central time) across EVERYTHING combined:** Apify, Apollo credits, Reoon, Lovable credits, any API or tool.
   Apollo credits count at the plan rate ($65 / 2,530 = $0.026 per credit). Prepaid credits still count.
