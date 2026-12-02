@@ -142,7 +142,7 @@ not require 5,000/day.**
   Apollo credits count at the plan rate ($65 / 2,530 = $0.026 per credit). Prepaid credits still count.
 - Before any paid action: add today's spend so far (ledger `spend_ledger.csv`) + the new action's estimate. If it would pass $25,
   do NOT run it; do the rest tomorrow or ask Neal. Never split a job to sneak under the cap.
-- After every paid action, append a row to `spend_ledger.csv` (date CT, service, what, units, usd).
+- After every paid action, append a row to `spend_ledger.csv` (date_ct, service, category, what, units, unit_label, usd, external_id — the external_id is what the Budget tab sync uses, so never reuse one).
 - **Every time money is spent, offer the cheaper alternative if one exists that keeps the same quality** (e.g. unfiltered
   Apify scrape + filter locally instead of paid filters; mine already-paid datasets first; excludeCids so known places are free;
   dedupe before unlocking Apollo; Reoon only the emails that survive dedupe). If there is none, say so in one line.

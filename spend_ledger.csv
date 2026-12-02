@@ -1,3 +1,6 @@
-date_ct,service,what,units,usd
-2026-12-02,Apollo,day-2 top-up unlocks (56 + 4),60 credits,1.54
-2026-12-02,Reoon,day-2 verification (54 Apollo + 12 Apify + 4),70 checks,0.00 (daily free credits)
+date_ct,service,category,what,units,unit_label,usd,external_id
+2026-12-01,Apollo,enrichment,T16 day-1 Apollo unlocks,98,credits,2.52,apollo:2026-12-01
+2026-12-02,Apollo,enrichment,T16 day-2 Apollo unlocks,60,credits,1.54,apollo:2026-12-02
+2026-12-02,Reoon,verification,day-2 verification (free daily credits),70,checks,0.00,reoon:2026-12-02
+2026-12-02,Lovable,tool building,New Niches tab build,7.6,credits,0.00,lovable:2026-12-02:new-niches
+2026-12-02,Lovable,tool building,Budget tab build,10,credits,0.00,lovable:2026-12-02:budget
