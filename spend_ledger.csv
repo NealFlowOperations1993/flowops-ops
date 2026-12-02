@@ -11,3 +11,4 @@ date_ct,service,category,what,units,unit_label,usd,external_id
 2026-12-02,Apollo,enrichment,T16 Dec 3 extension home-services top-up,3,credits,0.08,apollo:2026-12-02:day3-ext2
 2026-12-02,Lovable,tool building,Tool Studio pest-control-estimator build,6.7,credits,0.00,lovable:2026-12-02:pest-estimator
 2026-12-02,Apollo,enrichment,T16 Dec 3 deck Apollo top-up (Neal filter),7,credits,0.18,apollo:2026-12-02:day3-deck2
+2026-12-02,Apollo,enrichment,T16 Dec 3 deck|apollo landscaper/pool top-up,6,credits,0.16,apollo:2026-12-02:day3-lp
