@@ -4,9 +4,11 @@ Only leads in followup_drip.json 'queue' (paused by us on Dec 2) are ever resume
 import json,sys,time,datetime
 from gw import gw
 F='followup_drip.json'
-p=json.load(open(F)); n=int(sys.argv[1]) if len(sys.argv)>1 else p['per_day']
+p=json.load(open(F)); args=[a for a in sys.argv[1:] if not a.startswith('--')]
+n=int(args[0]) if args else p['per_day']
 today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-6))).date().isoformat()
-if any(r[2]==today for r in p['released']): sys.exit(f'already released today ({today})')
+force='--extra' in sys.argv
+if not force and any(r[2]==today for r in p['released']): sys.exit(f'already released today ({today})')
 batch,p['queue']=p['queue'][:n],p['queue'][n:]
 fail=[]
 for k in range(0,len(batch),90):

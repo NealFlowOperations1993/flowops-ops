@@ -150,7 +150,7 @@ not require 5,000/day.**
   Attached teardowns (Pipeline, Leadbird, Invictus, Callbox) only agree on short, lowercase, specific; none had A/B data.
   The 7 AM / 5 PM report shows opens + replies per subject ("Subject test" line). Judge winners on replies, then human opens.
 - **Old follow-up drip (Neal, Dec 2):** W3 Deck 4336994, W3 Hardscape 4336993, W1-B 4315256 ACTIVE again for follow-ups only.
-  200 released Dec 2; 1,199 paused in queue, released 200/day by scheduled task trig_01CMtZNtzmaCcxmK3gc4ie9F
+  480 released Dec 2; 919 paused in queue, released daily to fill inbox capacity (620/day total minus 104 new T16 minus T16 follow-ups minus 20 margin; Neal Dec 2) by scheduled task trig_01CMtZNtzmaCcxmK3gc4ie9F
   (scripts/t16/drip.py + followup_drip.json). 176 never-emailed W1-B leads and all held leads stay PAUSED.
 
 ## SPEND CAP (Neal, Dec 2) — HARD LIMIT, applies to every session
