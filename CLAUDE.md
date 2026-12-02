@@ -155,6 +155,8 @@ not require 5,000/day.**
   480 released Dec 2; 919 paused in queue, released daily to fill inbox capacity (620/day total minus 104 new T16 minus T16 follow-ups minus 20 margin; Neal Dec 2) by scheduled task trig_01CMtZNtzmaCcxmK3gc4ie9F
   (scripts/t16/drip.py + followup_drip.json). 176 never-emailed W1-B leads and all held leads stay PAUSED.
 
+- **Master Leads daily (Neal, Dec 2):** doc https://claude.ai/artifact/UxwTS5wWKXbb2ZVNz7rrnc is updated daily and its PDF sent at 9 AM Manila (8:40 PHT start) to Neal by DM and to #cold-email tagging Neal (scripts/master_leads/send.sh, scheduled task "Master Leads daily update + Slack"). This is Neal's explicit exception to the two-posts-a-day rule for #cold-email.
+
 ## SPEND CAP (Neal, Dec 2) — HARD LIMIT, applies to every session
 - **$25 per day (Central time) across EVERYTHING combined:** Apify, Apollo credits, Reoon, Lovable credits, any API or tool.
   Apollo credits count at the plan rate ($65 / 2,530 = $0.026 per credit). Prepaid credits still count.
