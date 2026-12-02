@@ -159,6 +159,8 @@ not require 5,000/day.**
 
 - **Apollo deck sourcing (Neal, Dec 2):** when the keyword-tag search runs dry, use the people search with q_keywords "deck" (company name contains deck), same owner titles (owner, co-owner, founder, president, ceo, principal), 1-25 staff, verified emails. Searching is free; only unlocks cost. Neal rejected wider titles (GM/partner/managing member), 1-50 staff, and Trex/TimberTech/Azek or porch/pergola searches: don't use them. ~122 never-emailed deck-named companies existed on Dec 2.
 
+- **Deck group widened (Neal, Dec 2):** deck builders, landscapers and pool builders are the same backyard buyer, so the Deck test group (both sources) now also takes landscapers and pool builders; Hardscape stays patio/paver/retaining-wall installers (a company goes to one group: patio/paver/wall-first = Hardscape, otherwise Deck). Copy and Copy B tool follow the company's own work: deck builders get the deck designer, landscapers/pool builders get the backyard visualizer. Apollo (same owner titles, 1-25 staff, verified): ~12,000 landscaping and ~700 pool-builder owners on Dec 2. Apify: already-paid datasets only (cycle over cap).
+
 ## SPEND CAP (Neal, Dec 2) — HARD LIMIT, applies to every session
 - **$25 per day (Central time) across EVERYTHING combined:** Apify, Apollo credits, Reoon, Lovable credits, any API or tool.
   Apollo credits count at the plan rate ($65 / 2,530 = $0.026 per credit). Prepaid credits still count.
