@@ -157,6 +157,8 @@ not require 5,000/day.**
 
 - **Master Leads daily (Neal, Dec 2):** doc https://claude.ai/artifact/UxwTS5wWKXbb2ZVNz7rrnc is updated daily and its PDF sent at 9 AM Manila (8:40 PHT start) to Neal by DM and to #cold-email tagging Neal (scripts/master_leads/send.sh, scheduled task "Master Leads daily update + Slack"). This is Neal's explicit exception to the two-posts-a-day rule for #cold-email. The same run has Brutus DM Neal the day's positives + hot list with the PDF (Neal, Dec 2; this replaced a Neal-to-Raine DM, which is stopped).
 
+- **Apollo deck sourcing (Neal, Dec 2):** when the keyword-tag search runs dry, use the people search with q_keywords "deck" (company name contains deck), same owner titles (owner, co-owner, founder, president, ceo, principal), 1-25 staff, verified emails. Searching is free; only unlocks cost. Neal rejected wider titles (GM/partner/managing member), 1-50 staff, and Trex/TimberTech/Azek or porch/pergola searches: don't use them. ~122 never-emailed deck-named companies existed on Dec 2.
+
 ## SPEND CAP (Neal, Dec 2) — HARD LIMIT, applies to every session
 - **$25 per day (Central time) across EVERYTHING combined:** Apify, Apollo credits, Reoon, Lovable credits, any API or tool.
   Apollo credits count at the plan rate ($65 / 2,530 = $0.026 per credit). Prepaid credits still count.
