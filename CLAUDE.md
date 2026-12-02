@@ -4,6 +4,8 @@ This project is the FlowOperations cold email engine: lead sourcing, tool genera
 Smartlead sending, reply handling and reporting. Read `docs/FlowOps_Cold_Email_Infrastructure.pdf`
 for the full picture before making changes.
 
+> **HARD $25/DAY SPEND CAP (Neal, Dec 2), every tool, scrape and API combined: check `spend_ledger.csv` + the estimate before ANY paid step, log every cost, name the cheaper option. Full rules: SPEND CAP section below.**
+
 ## Before running anything
 
 ```bash
