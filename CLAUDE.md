@@ -137,6 +137,17 @@ not require 5,000/day.**
 - **Check `campaign_lead_stats.notStarted` before judging performance.** A dry list looks
   identical to a paused campaign in reports.
 
+## SPEND CAP (Neal, Dec 2) — HARD LIMIT, applies to every session
+- **$25 per day (Central time) across EVERYTHING combined:** Apify, Apollo credits, Reoon, Lovable credits, any API or tool.
+  Apollo credits count at the plan rate ($65 / 2,530 = $0.026 per credit). Prepaid credits still count.
+- Before any paid action: add today's spend so far (ledger `spend_ledger.csv`) + the new action's estimate. If it would pass $25,
+  do NOT run it; do the rest tomorrow or ask Neal. Never split a job to sneak under the cap.
+- After every paid action, append a row to `spend_ledger.csv` (date CT, service, what, units, usd).
+- **Every time money is spent, offer the cheaper alternative if one exists that keeps the same quality** (e.g. unfiltered
+  Apify scrape + filter locally instead of paid filters; mine already-paid datasets first; excludeCids so known places are free;
+  dedupe before unlocking Apollo; Reoon only the emails that survive dedupe). If there is none, say so in one line.
+- Nov 22-23 lesson: paid Apify filters ($0.001 each per place) made places cost $0.007 instead of $0.003. Filter locally.
+
 ## NEW STRATEGY (Neal, Nov 30) — supersedes the winning-period setup below
 - ALL campaigns PAUSED Nov 30 ~09:47 UTC (4585882, 4336994, 4336993, 4315253-6). Warmup untouched. Campaign Guard stays unpublished.
 - Test: 3 variables, equal split across every cell: lead source (Apify Google Maps / Apollo) x niche (Hardscape, Deck,
