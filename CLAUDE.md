@@ -148,6 +148,13 @@ not require 5,000/day.**
   dedupe before unlocking Apollo; Reoon only the emails that survive dedupe). If there is none, say so in one line.
 - Nov 22-23 lesson: paid Apify filters ($0.001 each per place) made places cost $0.007 instead of $0.003. Filter locally.
 
+## MICRO SAAS TOOL RULES (Neal, Dec 2) — absolute, for every niche
+1. **A tool must solve a deep, burning pain of the owner that the VOC proves** (owner quote + link). No VOC evidence, no tool.
+2. **A tool must be part of a lead-generation strategy.** It goes on the owner's landing page and becomes more valuable the more
+   leads we send. Outreach: "Here's your <tool>. I'd love to get on a call to show you how to integrate it." Call pitch: we
+   generate 30+ qualified estimates a month; the tool handles that volume (e.g. hardscape 3D estimator filters tire kickers so
+   they only drive to real jobs). Every proposed tool states its VOC pain and this bridge.
+
 ## NEW STRATEGY (Neal, Nov 30) — supersedes the winning-period setup below
 - ALL campaigns PAUSED Nov 30 ~09:47 UTC (4585882, 4336994, 4336993, 4315253-6). Warmup untouched. Campaign Guard stays unpublished.
 - Test: 3 variables, equal split across every cell: lead source (Apify Google Maps / Apollo) x niche (Hardscape, Deck,
