@@ -14,3 +14,4 @@ date_ct,service,category,what,units,unit_label,usd,external_id
 2026-12-02,Apollo,enrichment,T16 Dec 3 deck|apollo landscaper/pool top-up,6,credits,0.16,apollo:2026-12-02:day3-lp
 2026-12-02,Apollo,enrichment,T16 Dec 3 deck|apollo landscaper/pool replacements for fence-first leads,3,credits,0.08,apollo:2026-12-02:day3-lp2
 2026-12-03,Lovable,tool building,Tool Studio roofing-estimator build,5.2,credits,0.00,lovable:2026-12-03:roofing-estimator
+2026-12-03,Lovable,tool building,Tool Studio backyard visualizer: pool/spa/planting/lawn/trees,1.9,credits,0.00,lovable:2026-12-03:visualizer-pool-planting
