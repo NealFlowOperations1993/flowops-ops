@@ -70,10 +70,20 @@ cap = min(cnt.values()) if cnt else 0
 for k in camps: print(f'{k:20} {cnt[k]}')
 print('equal cap =', cap, 'limiting:', [k for k, v in cnt.items() if v == cap])
 print('ERRORS', len(errs)); [print(' ', x) for x in errs[:100]]
+def pick(rows, n):
+    # balance opener arms (review vs site; fallbacks count with site) then subjects
+    pool = list(rows); out = []; oc = collections.Counter(); sc = collections.Counter()
+    arm = lambda r: 'review' if r['custom_fields'].get('opener_test') == 'review' else 'site'
+    while pool and len(out) < n:
+        want = min(('review', 'site'), key=lambda a: (oc[a], a != 'site'))
+        cands = [r for r in pool if arm(r) == want] or pool
+        r = min(cands, key=lambda r: (sc[r['custom_fields'].get('subject_test')], r['custom_fields'].get('opener_test') == 'fallback'))
+        pool.remove(r); out.append(r); oc[arm(r)] += 1; sc[r['custom_fields'].get('subject_test')] += 1
+    return out
 if '--write' in sys.argv:
     ready = {}; keep = set()
     for k, c in camps.items():
-        rows = new[str(c)][:cap]
+        rows = pick(new[str(c)], cap)
         keep |= {r['email'].lower() for r in rows}
         ready[k] = {'campaign_id': c, 'lead_list': [{'email': r['email'], 'first_name': r.get('first_name') or '', 'company_name': r.get('company_name') or '', 'website': r.get('website') or '', 'custom_fields': {kk: ('' if vv is None else str(vv)) for kk, vv in r['custom_fields'].items()}} for r in rows],
                     'settings': {'ignore_global_block_list': False, 'ignore_unsubscribe_list': False, 'ignore_duplicate_leads_in_other_campaign': False}}
