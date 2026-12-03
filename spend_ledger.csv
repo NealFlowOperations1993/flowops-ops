@@ -15,3 +15,7 @@ date_ct,service,category,what,units,unit_label,usd,external_id
 2026-12-02,Apollo,enrichment,T16 Dec 3 deck|apollo landscaper/pool replacements for fence-first leads,3,credits,0.08,apollo:2026-12-02:day3-lp2
 2026-12-03,Lovable,tool building,Tool Studio roofing-estimator build,5.2,credits,0.00,lovable:2026-12-03:roofing-estimator
 2026-12-03,Lovable,tool building,Tool Studio backyard visualizer: pool/spa/planting/lawn/trees,1.9,credits,0.00,lovable:2026-12-03:visualizer-pool-planting
+2026-12-03,Apollo,lead unlock,T16 deck|apollo top-up for Dec 3 extension (landscapers + pool builders),20,credits,0.52,apollo:2026-12-03:deck-ext-bulkmatch-20
+2026-12-03,Apollo,lead unlock,T16 hardscape|apollo extension for Dec 3 304-send (12 owner unlocks),12,credits,0.31,apollo:2026-12-03:t16-hardscape-ext
+2026-12-03,Apollo,lead unlock,T16 gc|apollo extension for Dec 3 304-send (17 owner unlocks),17,credits,0.44,apollo:2026-12-03:gc-ext-dec3
+2026-12-03,Apollo,lead unlock,T16 hs|apollo extension for Dec 3 304-send (18 owner unlocks),18,credits,0.46,apollo:2026-12-03:hs-ext-dec3
