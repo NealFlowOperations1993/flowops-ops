@@ -161,6 +161,8 @@ not require 5,000/day.**
 
 - **Deck group widened (Neal, Dec 2):** deck builders, landscapers and pool builders are the same backyard buyer, so the Deck test group (both sources) now also takes landscapers and pool builders; Hardscape stays patio/paver/retaining-wall installers (a company goes to one group: patio/paver/wall-first = Hardscape, otherwise Deck). Copy and Copy B tool follow the company's own work: deck builders get the deck designer, landscapers/pool builders get the backyard visualizer. Apollo (same owner titles, 1-25 staff, verified): ~12,000 landscaping and ~700 pool-builder owners on Dec 2. Apify: already-paid datasets only (cycle over cap).
 
+- **Home Services widened (Neal, Dec 3):** hs also takes roofing contractors and more HVAC/plumbing (subtrades, not measured separately; never in Deck). Their Copy B tool must come from owner research, not a default estimator; until Neal approves it, new roofing/HVAC/plumbing leads go to hs Copy A only.
+
 - **50/50 rule (Neal, Dec 2):** every day half the sends are first emails, half follow-ups. Capacity 620/day → 19 new leads per T16 campaign (304 first emails) from Dec 4; Dec 3 = 192 + 192. Morning task trig_01CMtZNtzmaCcxmK3gc4ie9F releases exactly (first emails − T16 follow-ups due) old follow-ups that are due that day (scripts/t16/drip.py); evening task trig_01AhjeibZg67s5n33VZFZ1BN pauses anything unsent back into the queue (drip_evening.py). Daily build (9:13 AM CT) writes dec<N>/READY_day<N>_upload.json; daily upload at 3:37 PM CT.
 
 ## SPEND CAP (Neal, Dec 2) — HARD LIMIT, applies to every session
