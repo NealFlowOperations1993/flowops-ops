@@ -177,7 +177,7 @@ not require 5,000/day.**
 - Nov 22-23 lesson: paid Apify filters ($0.001 each per place) made places cost $0.007 instead of $0.003. Filter locally.
 
 ## MICRO SAAS TOOL RULES (Neal, Dec 2) — absolute, for every niche
-1. **A tool must solve a deep, burning pain of the owner that the VOC proves** (owner quote + link). No VOC evidence, no tool.
+1. **A tool must solve a deep, burning pain of the owner that the VOC proves.** Naming the pain from our research is enough; a verbatim owner quote is not required (Neal, Dec 3). Pains per niche: `docs/voc/VOC_owner_pains_dec3.md`. Tools must actually work (no mock demos; Neal, Dec 3).
 2. **A tool must be part of a lead-generation strategy.** It goes on the owner's landing page and becomes more valuable the more
    leads we send. Outreach: "Here's your <tool>. I'd love to get on a call to show you how to integrate it." Call pitch: we
    generate 30+ qualified estimates a month; the tool handles that volume (e.g. hardscape 3D estimator filters tire kickers so
