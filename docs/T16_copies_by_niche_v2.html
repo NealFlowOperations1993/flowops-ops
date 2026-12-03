@@ -1,0 +1,440 @@
+<title>T16 Copies by Niche</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; a tool table up top, then one block per niche with A/B email pairs side by side on wide screens */
+:root{--bg:#f6f7f8;--panel:#ffffff;--fg:#1b2026;--muted:#5d6671;--line:#dde1e6;--accent:#1f6f5c;--chip:#e6f2ee;--new:#fff4d6;--newfg:#7a5500;
+--display:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121518;--panel:#1a1e22;--fg:#e7eaee;--muted:#9aa3ad;--line:#2b3138;--accent:#5cc1a5;--chip:#1d3530;--new:#3a2f12;--newfg:#f1cf7a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121518;--panel:#1a1e22;--fg:#e7eaee;--muted:#9aa3ad;--line:#2b3138;--accent:#5cc1a5;--chip:#1d3530;--new:#3a2f12;--newfg:#f1cf7a;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 64px;display:flex;flex-direction:column;gap:28px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:1.9rem}h2{font-size:1.35rem}h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+p{margin:0}.muted{color:var(--muted)}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+.chip{display:inline-block;padding:1px 8px;border-radius:99px;background:var(--chip);color:var(--accent);font-size:12px;font-weight:600;white-space:nowrap}
+.chip.new{background:var(--new);color:var(--newfg)}
+section{display:flex;flex-direction:column;gap:12px;padding-top:8px;border-top:1px solid var(--line)}
+.pain{font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.mail{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.mail .body{white-space:pre-wrap;font-size:14px}
+.ph{color:var(--accent);font-weight:600}
+.ex{font-size:13px;border-left:3px solid var(--line);padding-left:10px;color:var(--muted);white-space:pre-wrap}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+ul{margin:0;padding-left:20px}
+</style>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:8px">
+<h1>T16 copies by niche · v2</h1>
+<p class="muted">Dec 3, rewritten after Neal's notes. Each niche starts from its named pain (docs/voc/VOC_owner_pains_dec3.md), and every line of the email serves that one pain. No link in Email 1. <span class="ph">{Green}</span> parts are filled per lead.</p>
+</header>
+<div class="note">
+<h3>What I learned from Neal's notes</h3>
+<ul>
+<li><b>One thread.</b> The observation, the reflection, the pain line and the offer are all about the same thing. Pick the observation <i>because</i> it leads to the pain: a client of five years leads to "more clients like that"; a "Best of Katy" award doesn't.</li>
+<li><b>The reflection names why that observation matters to their money</b> ("Clients who stay that long are what keep a cleaning schedule full"), so the pain line follows on its own.</li>
+<li><b>Say how the tool helps them, not just what it does.</b> Every Copy B now ends its offer with the payoff: they see what each request is worth before they call back, so they pick the ones that pay the most. That is true today: every request email to the owner shows the answers and the price range the customer saw.</li>
+<li><b>Every sentence is a full sentence.</b> The Email 2 line "Paying more every month for people who are just shopping around." had no subject or verb. Fixed everywhere.</li>
+<li><b>Pain first, then the tool.</b> Each section starts with the named pain; the tool is the one that fixes it.</li>
+</ul></div>
+<div class="note">
+<h3>Tools</h3>
+<ul>
+<li>Every tool collects what the owner needs to pick the best jobs (how often, plan type, urgency, budget, who signs, other quotes), and every request email to the owner shows the customer's answers and the price range they saw.</li>
+</ul></div>
+<section>
+<h2>House cleaning</h2>
+<p class="pain"><b>Pain (VOC):</b> the cost per lead keeps climbing, and the people you pay for are shopping around.</p>
+<p class="pain"><b>Observation to look for:</b> a review from a client who has booked them for months or years (weekly, every two weeks, "for 5 years").</p>
+<div class="ex">Pattern, not a real lead: "I saw Maria's review saying you've cleaned their home every two weeks for five years. Clients who stay that long are what keep a cleaning schedule full."</div>
+<p class="pain"><b>Tool:</b> house-cleaning-estimator (built). It already asks for frequency (weekly, every two weeks, monthly, one-time), and the owner's email shows it with the price range.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather add more clients like that than keep paying for leads who only want the cheapest clean.
+
+We build AI-powered marketing systems that bring you homeowners who want recurring cleaning and have already seen your price, so your schedule fills with weekly and biweekly clients instead of one-time shoppers. We've generated over $20M in jobs for our clients.
+
+Open to a short call about adding more recurring clients?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because this is costing you jobs.
+
+Every lead you buy from a directory goes to other cleaners at the same time, and the price per lead keeps going up.
+
+We bring homeowners straight to you who already know your price, and you choose the ones that fit your schedule. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather add more clients like that than keep paying for leads who only want the cheapest clean.
+
+I built a free cleaning estimator for <span class="ph">{Company}</span>. Homeowners enter their home size and how often they want cleaning, see your price, and send the request only to you. You see whether it's a weekly client or a one-time clean and what it's worth before you call back, so you pick the ones that pay the most.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the cleaning estimator we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Paying for leads gets more expensive every month, and most of those people are calling three other cleaners too. With this on your site, homeowners see your price before they reach out. Every request tells you the home size, how often they want cleaning and the price they saw, so you can call the weekly clients first. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>Commercial cleaning</h2>
+<p class="pain"><b>Pain (VOC):</b> finding the next client is the hard part; walkthroughs end in a proposal and no answer, or the cheapest bid wins.</p>
+<p class="pain"><b>Observation to look for:</b> a review or site fact about a long-term account ("they've cleaned our office for 8 years") or a building type they serve.</p>
+<div class="ex">Pattern: "I saw the review from the office manager at Dalton Dental saying your crew has cleaned their office for eight years. Accounts that stay that long are what a cleaning company is built on."</div>
+<p class="pain"><b>Tool:</b> cleaning-cost-estimator (built). It already asks who signs the contract.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather win more accounts like that than keep doing walkthroughs that end with "we'll stay with our current cleaner."
+
+We build outbound systems that reach office and facility managers in your area who are unhappy with their cleaner, so your walkthroughs are with buyers ready to switch. We've generated over $20M in jobs for our clients.
+
+Open to a short call about winning your next accounts?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because this is costing you accounts.
+
+Most walkthroughs end with a proposal and no answer, or the account goes to the cheapest bid.
+
+We find the facility managers in your area who are ready to switch and put you in front of them, so your time goes to accounts you can win. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather win more accounts like that than keep doing walkthroughs for buildings that never sign.
+
+I built a free cleaning cost estimator for <span class="ph">{Company}</span>. Facility managers enter their square footage and cleaning nights, see a monthly price, and request a walkthrough only with you. Before you go, you know the building, the schedule, who signs the contract and what the account is worth each month, so you walk through the ones that pay the most.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the cleaning cost estimator we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Walkthroughs take hours, and most end with a proposal and no answer. With this on your site, facility managers see a monthly range before they book. Every request shows the building type, size, nights per week, who signs the contract and the monthly range, so you go after the biggest accounts first. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>Roofing (Home Services subtrade)</h2>
+<p class="pain"><b>Pain (VOC):</b> Google's cost per roofing lead went from $73.62 to $106.87 (Lead Smart, Sep 2026); Angi jobs are "always the cheapest smallest jobs" (r/Roofing); calls missed while the crew is on a roof.</p>
+<p class="pain"><b>Observation to look for:</b> a review of a full roof replacement or a storm job.</p>
+<div class="ex">Pattern, not a real lead: "I saw Dave's review of the full roof replacement your crew finished in two days after the hail storm. A job like that is worth more than a month of small repair calls."</div>
+<p class="pain"><b>Tool:</b> roofing-estimator (built Dec 3, 5.2 Lovable credits). It asks the job (leak, storm or hail, repair, full replacement, new roof, inspection), the insurance claim for storm jobs, roof size, material, stories, roof age and urgency, and shows a price range. Roofing Copy B starts once its links are tested.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather land more jobs like that than keep paying Google and Angi for leads that turn out to be the smallest repairs.
+
+We build outbound systems that bring you roofing work from property managers, HOAs and facility managers in your area. Those jobs come only to you, they come back every year, and they don't stop when Google changes something. We've generated over $20M in jobs for our clients.
+
+Open to a short call about building roofing work you own?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because this is costing you jobs.
+
+Google's cost per roofing lead went from about $74 to $107, and many of the jobs that come through Angi are the smallest ones.
+
+We reach the property managers and HOAs in your area for you, so the work comes straight to you and keeps coming back. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather land more jobs like that than keep paying Google and Angi for leads that turn out to be the smallest repairs.
+
+I built a free roofing estimator for <span class="ph">{Company}</span>. Homeowners pick the job, from a leak repair to a full replacement, enter their roof size and material, see your price range, and send the request only to you. You see which requests are full replacements and what each is worth before you call back, so you call the biggest jobs first.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the roofing estimator we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Google's cost per roofing lead went from about $74 to $107, and the jobs that come through Angi are often the smallest. With this on your site, homeowners see your price range and send their request only to you. Every request shows the job, the roof size, how urgent it is and the price they saw, so you call the full replacements first. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>HVAC (Home Services subtrade)</h2>
+<p class="pain"><b>Pain (VOC):</b> shared leads: "It is not a lead. It is an auction where they charge all of us to enter." (r/hvacadvice); phone price shoppers; missed calls in busy season.</p>
+<p class="pain"><b>Observation to look for:</b> a review of a system replacement, or a customer whose heat or AC they fixed fast.</p>
+<div class="ex">Pattern: "I saw Karen's review saying you had their heat back on the same night it went out. Customers who call you first like that are worth more than any lead you can buy."</div>
+<p class="pain"><b>Tool:</b> hvac-replacement-estimator (built). It shows good, better and best prices and asks how soon they need it and whether they're getting other quotes.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather have more customers like that than keep paying for leads four other HVAC companies got at the same time.
+
+We build outbound systems that bring you HVAC work from property managers, HOAs and facility managers in your area. Those jobs come only to you, they come back every year, and they don't stop when Google changes something. We've generated over $20M in jobs for our clients.
+
+Open to a short call about building HVAC work you own?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because this is costing you jobs.
+
+Every lead from Angi or HomeAdvisor goes to several HVAC companies at once, so you're paying to enter an auction.
+
+We reach the property managers and HOAs in your area for you, so the work comes straight to you and keeps coming back. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather have more customers like that than keep paying for leads four other HVAC companies got at the same time.
+
+I built a free HVAC replacement estimator for <span class="ph">{Company}</span>. Homeowners pick their system, see your good, better and best prices, and send the request only to you. Each request tells you how soon they need it, which option they picked and, if they answer, whether they're getting other quotes, so you call the ready buyers first.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the HVAC replacement estimator we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Leads from Angi and HomeAdvisor go to several HVAC companies at once, so you're racing four others to the same homeowner. With this on your site, homeowners see your good, better and best prices and send their request only to you. Every request shows the system, how soon they need it, the option they picked and, if they answer, whether they're getting other quotes, so you call the biggest replacements first. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>Plumbing (Home Services subtrade)</h2>
+<p class="pain"><b>Pain (VOC):</b> Google's cost per plumbing lead is $69, up 7.7% from last year (SearchLight, Nov 16), in cities with "1,000s of other companies" (r/googleads); phone price shoppers who won't pay a trip fee.</p>
+<p class="pain"><b>Observation to look for:</b> a review from a repeat customer, or a big job (repipe, water heater, sewer line).</p>
+<div class="ex">Pattern: "I saw Tom's review saying they've called you for every plumbing problem since 2015. Customers who call you directly like that are worth more than any lead you can buy."</div>
+<p class="pain"><b>Tool:</b> plumbing-estimator (built). It asks the job, the home's age and how urgent it is.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather have more customers like that than keep paying Google for leads every other plumber in town also got.
+
+We build outbound systems that bring you plumbing work from property managers, HOAs and facility managers in your area. Those jobs come only to you, they come back every year, and they don't stop when Google changes something. We've generated over $20M in jobs for our clients.
+
+Open to a short call about building plumbing work you own?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because this is costing you jobs.
+
+Google's cost per plumbing lead is up about 8% from last year, and in most cities you're competing with dozens of other plumbers for the same call.
+
+We reach the property managers and HOAs in your area for you, so the work comes straight to you and keeps coming back. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather have more customers like that than keep paying Google for leads every other plumber in town also got.
+
+I built a free plumbing estimator for <span class="ph">{Company}</span>. Homeowners pick the job, from a clog to a repipe, say how urgent it is, see your price range, and send the request only to you. You see which requests are big jobs and which are emergencies before you call back, so you call the ones that pay the most first.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the plumbing estimator we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Google's cost per plumbing lead keeps rising, and every lead you buy goes to other plumbers too. With this on your site, homeowners see your price range before they call, so the people who reach out already know what the job costs. Every request shows the job, how urgent it is, the home's age and the price they saw, so you call the biggest jobs first. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>Pest control</h2>
+<p class="pain"><b>Pain (VOC):</b> lead sources eat profit with no guaranteed results; one-time customers don't come back.</p>
+<p class="pain"><b>Observation to look for:</b> a review from a customer on a plan for years, or one who calls them every season.</p>
+<div class="ex">Pattern: "I saw Linda's review saying they've been on your quarterly plan for six years. Customers like that are the ones who fill a route."</div>
+<p class="pain"><b>Tool:</b> pest-control-estimator (built). It already offers quarterly and monthly plans, so no new build is needed.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather add more customers like that than keep paying for leads that eat your margin and never come back.
+
+We build AI-powered marketing systems that bring you homeowners who want regular service, straight to you, with no shared leads. We've generated over $20M in jobs for our clients.
+
+Open to a short call about filling your route with plan customers?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because this is costing you jobs.
+
+A one-time lead costs as much as a customer who stays for years, and most never call again.
+
+We bring you homeowners who want a regular plan, straight to you and only you. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather add more customers like that than keep paying for one-time leads that never come back.
+
+I built a free pest control estimator for <span class="ph">{Company}</span>. Homeowners pick their pest and home size, choose a one-time treatment or a quarterly or monthly plan, see your price, and send the request only to you. You see who wants a plan before you call back, so you call the plan customers first.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the pest control estimator we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+A one-time lead costs as much as a customer who stays for years, and most never call again. With this on your site, homeowners see your price and can pick a quarterly or monthly plan before they reach out. Every request shows the pest, the home size, the plan they picked and the price they saw, so you know which ones will be on your route for years. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>General contractors / remodelers</h2>
+<p class="pain"><b>Pain (VOC):</b> Contractor quoting drops about 31% by December, and about 50% in Wisconsin, Iowa and Minnesota (Joist data, from Angela's research; I couldn't open the article because our network blocks that site). It counts quotes from contractors in general. On top of that, 51% of 478 remodelers already report fewer inquiries than normal (USRI, Nov 23).</p>
+<p class="pain"><b>Offer:</b> make December the month they fill their calendar for the new year. Remodels run indoors, so the copy says "the new year", not spring.</p>
+<p class="pain"><b>Observation to look for:</b> a review of a big project (kitchen, addition, whole home) or a project on their site.</p>
+<div class="ex">Real Dec 3 opener, re-tied: "I saw on your site that Benchmark did the Pinole whole-house remodel. Projects like that are what fill a contractor's year."</div>
+<p class="pain"><b>Tool:</b> gc-project-planner (built). It asks budget band, timeline and HOA.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather start the new year with your calendar already full than watch quote requests slow down every December.
+
+We build AI-powered marketing systems that bring you homeowners who are planning their remodels for the new year and have already seen what they cost, so December becomes the month you fill your calendar instead of the slowest month of your year. We've generated over $20M in jobs for our clients.
+
+Open to a short call about filling your calendar this month?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because December is when next year's calendar gets filled.
+
+Contractors get about a third fewer quote requests in December, and about half of remodelers say inquiries were already down this year.
+
+We bring you homeowners who are planning their projects for the new year now and have already seen what they cost, so you start the new year booked instead of chasing leads in January. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather start the new year with your calendar already full than watch quote requests slow down every December.
+
+I built a free project planner for <span class="ph">{Company}</span>. Homeowners pick the project, size and finish, see a price range, and tell you their budget and timeline. They can plan their remodel on your site any night, even when nobody's calling, and you see what each job is worth, so you book the best-paying ones first.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the project planner we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Contractors get about a third fewer quote requests in December. With this on your site, homeowners planning a remodel for the new year can see a price range tonight and give you their budget, timeline, HOA status and photos, without waiting to call you in January. Every request shows what the project is worth and when they want to start, so you can book the biggest projects first. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>Deck builders</h2>
+<p class="pain"><b>Pain (VOC):</b> Contractor quoting drops about 31% by December, and about 50% in Wisconsin, Iowa and Minnesota (Joist data, from Angela's research; I couldn't open the article because our network blocks that site). It counts quotes from contractors in general. Second pain: quoting price shoppers (our old best email).</p>
+<p class="pain"><b>Offer:</b> make December the month they book spring builds, not the slowest month. No promise of December installs.</p>
+<p class="pain"><b>Observation to look for:</b> a review of a finished deck. Reflection ties it to spring, e.g. "A deck like that is the kind of job that fills a spring."</p>
+<div class="ex">Real Dec 3 opener, re-tied: "I saw on your site that AMH builds custom decks across Snohomish and Skagit County. Decks like that are what a full spring calendar is made of."</div>
+<p class="pain"><b>Tool:</b> deck-visualizer (built), with a budget step. No start-month question, so the copy doesn't claim one.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather head into spring with your calendar already full than watch quote requests slow down every December.
+
+We build AI-powered marketing systems that bring you homeowners who are planning their spring decks now and have already seen what a deck like yours costs, so December becomes the month you book your spring builds instead of the slowest month of your year. We've generated over $20M in jobs for our clients.
+
+Open to a short call about filling your spring calendar this month?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because December is when spring calendars get filled.
+
+Contractors get about a third fewer quote requests in December, and about half as many in the coldest states.
+
+We bring you homeowners who are planning their spring decks now and have already seen what they cost, so you start spring booked instead of chasing leads in March. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather head into spring with your calendar already full than watch quote requests slow down every December.
+
+I built a free deck designer for <span class="ph">{Company}</span>. Homeowners pick the size, boards and color, see a price range, and tell you their budget. They can plan their spring decks on your site any night, even when nobody's calling, and you see what each job is worth, so you book the best-paying ones first.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the deck designer we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Contractors get about a third fewer quote requests in December. With this on your site, homeowners thinking about a spring deck can design it and see a price range tonight, without waiting to call you in March. Every request shows the deck they designed, their budget and the range they saw, so you can book the biggest spring builds before anyone else quotes them. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>Landscapers and pool builders (Deck group)</h2>
+<p class="pain"><b>Pain (VOC):</b> Contractor quoting drops about 31% by December, and about 50% in Wisconsin, Iowa and Minnesota (Joist data, from Angela's research; I couldn't open the article because our network blocks that site). It counts quotes from contractors in general. Second pain: quoting yards and drawing pool designs for people whose budget was never close.</p>
+<p class="pain"><b>Offer:</b> make December the month they book spring projects. No promise of December installs.</p>
+<p class="pain"><b>Observation to look for:</b> a review of a big backyard or pool project. Reflection ties it to spring.</p>
+<div class="ex">Real Dec 3 opener, re-tied: "I saw Eduardo Oviedo's review of the $86,000 outdoor renovation your team built for him. Projects like that are what a full spring calendar is made of."</div>
+<p class="pain"><b>Tool:</b> landscapers get the backyard visualizer (patio, walkway, retaining wall, fire pit, outdoor kitchen, steps, lighting; it has no planting or lawn options, so the copy names only those). Pool builders get the pool cost estimator (built: pool type, size, shape, finish, deck and features, a design rendering, "when do you want to swim" and "does it fit your budget").</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather head into spring with your calendar already full than watch quote requests slow down every December.
+
+We build AI-powered marketing systems that bring you homeowners who are planning their <span class="ph">{spring backyard / pool for next summer}</span> now and have already seen what it costs, so December becomes the month you book your spring projects instead of the slowest month of your year. We've generated over $20M in jobs for our clients.
+
+Open to a short call about filling your spring calendar this month?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because December is when spring calendars get filled.
+
+Contractors get about a third fewer quote requests in December, and about half as many in the coldest states.
+
+We bring you homeowners who are planning their <span class="ph">{landscapers: spring backyard projects / pool builders: pools for next summer}</span> now and have already seen what they cost, so you start spring booked instead of chasing leads in March. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather head into spring with your calendar already full than watch quote requests slow down every December.
+
+I built a free <span class="ph">{landscapers: backyard visualizer / pool builders: pool designer}</span> for <span class="ph">{Company}</span>. <span class="ph">{landscapers: A homeowner uploads a photo of their yard, sees the patio, walkway, fire pit or outdoor kitchen designed on it with a price range, and tells you their budget. / pool builders: A homeowner picks the pool type, size, finish, deck and features, sees it rendered with a price range, and tells you when they want to swim and whether it fits their budget.}</span> They can plan their <span class="ph">{landscapers: spring backyard projects / pool builders: pools for next summer}</span> on your site any night, even when nobody's calling, and you see what each job is worth, so you book the best-paying ones first.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the <span class="ph">{backyard visualizer / pool designer}</span> we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Contractors get about a third fewer quote requests in December. With this on your site, homeowners thinking about a <span class="ph">{new patio or outdoor kitchen / pool}</span> can design it and see a price range tonight, without waiting to call you in March. Every request shows the design, <span class="ph">{their budget / when they want to swim and whether it fits their budget}</span> and the range they saw, so you can book the biggest spring projects before anyone else quotes them. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section><section>
+<h2>Hardscape</h2>
+<p class="pain"><b>Pain (VOC):</b> winter slowdown. Contractor quoting drops about 31% by December, and about 50% in Wisconsin, Iowa and Minnesota (Joist data, from Angela's research; I couldn't open the article myself because our network blocks that site). The figure is for contractors in general, not hardscape alone. Second pain: driving out to quote people whose budget was never close.</p>
+<p class="pain"><b>Offer:</b> make December the month they book spring, not the slowest month of the year. We don't promise December installs: frozen ground stops patio work in cold states.</p>
+<p class="pain"><b>Observation to look for:</b> a review of a patio, wall or paver project. The reflection ties it to spring, e.g. "A patio like that is the kind of job that fills a spring."</p>
+<div class="ex">Real Dec 3 opener, re-tied: "I saw on your site that PaveScapes installs thin paver overlays around Orange County. Jobs like that are what a full spring calendar is made of."</div>
+<p class="pain"><b>Tool:</b> backyard-visualizer (built). It has a budget step. It doesn't ask for a start month, so the copy doesn't claim it does.</p>
+<div class="grid">
+<div class="mail"><h3>Copy A · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather head into spring with your calendar already full than watch quote requests slow down every December.
+
+We build AI-powered marketing systems that bring you homeowners who are planning their spring patios now, so December becomes the month you book your spring jobs instead of the slowest month of your year. We've generated over $20M in jobs for our clients.
+
+Open to a short call about filling your spring calendar this month?</div></div>
+<div class="mail"><h3>Copy A · Email 2</h3><div class="body">Following up because December is when spring calendars get filled.
+
+Contractors get about a third fewer quote requests in December, and about half as many in the coldest states.
+
+We bring you homeowners who are planning their spring projects now and have already seen what they cost, so you start spring booked instead of chasing leads in March. That's how we've generated over $20M in jobs for our clients.
+
+Open to a 15-minute call this week?</div></div>
+<div class="mail"><h3>Copy B · Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather head into spring with your calendar already full than watch quote requests slow down every December.
+
+I built a free backyard visualizer for <span class="ph">{Company}</span>. A homeowner uploads a photo of their yard, sees the patio designed on it with a price range, and tells you their budget. They can plan their spring patio on your site any night, even when nobody's calling, and you see what each job is worth, so you book the best-paying ones first.
+
+Want me to send it over?</div></div>
+<div class="mail"><h3>Copy B · Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the backyard visualizer we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+Contractors get about a third fewer quote requests in December. With this on your site, homeowners thinking about a spring patio can design it and see a price range tonight, without waiting to call you in March. Every request shows the design, their budget and the range they saw, so you can book the biggest spring jobs before anyone else quotes them. It's already set up for <span class="ph">{Company}</span>: your name, your colors, your services and your price ranges. It takes about a minute to try.
+
+I'd love to get on a quick call to show you how to put it on your site.</div></div>
+</div></section>
+<section>
+<h2>New test · Custom tool (deck, landscapers, pool builders, hardscape)</h2>
+<p class="pain"><b>Pain (VOC):</b> losing jobs to whoever quotes lowest. Owners: price shoppers (our best email, 2 positives / 281) and being undercut by lowball bidders (Nov 30 file). Homeowners compare several quotes: "Estimate was over 15k higher than the other 2 I received" (VOC_deck.md); "I had been paying two to three times the market rate" (VOC_hardscape.md). When homeowners can't tell builders apart, price decides.</p>
+<p class="pain"><b>Idea (Neal):</b> a calculator only answers "what does it cost?". Homeowners also want to know who's the best. Instead of one tool for everyone, we build tools around what each company's customers need, and we send a sample that is not a price tool.</p>
+<p class="pain"><b>Sample tool:</b> <b>not built yet</b>. Proposed: a "<span class="ph">{Company}</span> project showcase": the homeowner picks the project they're planning and sees that company's own reviews from jobs like it, then asks for a visit. No prices anywhere. Needs your OK on the build cost (see the message).</p>
+<p class="pain"><b>Note:</b> the copy makes no claim about what competitors put on their sites; "a price calculator only answers one question" is an opinion, not a fact about them.</p>
+<div class="grid">
+<div class="mail"><h3>Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+I'm sure you'd rather win jobs because homeowners can see you build better than lose them to whoever quoted lowest.
+
+A price calculator only answers one question, and homeowners comparing three quotes are asking a bigger one: who'll do it right? So instead of giving every customer the same calculator, we build tools around what your customers need to see before they hire you. I made a sample for <span class="ph">{Company}</span> that isn't a calculator: homeowners pick the project they're planning, see your own reviews from jobs like it, and ask you for a visit.
+
+It's just a sample, and we can build whatever your customers need. Want me to send it over?</div></div>
+<div class="mail"><h3>Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's the sample we built for <span class="ph">{Company}</span>: <span class="ph">{link}</span>
+
+When homeowners can't tell three builders apart, price decides. This shows them, in your customers' own words, how jobs like theirs went with you, and every request comes only to you. It's one example: whatever your customers ask before they hire you, we can build a tool around it. It takes about a minute to try.
+
+I'd love to get on a quick call to hear what your customers ask most and show you what we'd build.</div></div>
+</div></section><section>
+<h2>New test · FlowScore (every niche)</h2>
+<p class="pain"><b>What FlowScore is (read from its code):</b> a free one-minute scan of the company's website across eight areas (lead capture, booking, email setup, ad tracking, SEO, CRM and follow-up, trust and proof, speed on phones), with the fixes in order. Pages: /flowscore-v2/hardscapers, /flowscore-v2/home-services and the general /flowscore-v2.</p>
+<p class="pain"><b>Pain tie (VOC):</b> each niche keeps its own pain line. The bridge: fewer quote requests in December (Joist) or a higher cost per lead (Lead Smart, SearchLight, r/cleaningbusiness) makes every visitor worth more, so losing one on the website hurts more.</p>
+<p class="pain"><b>Rule kept:</b> the copy never says their site is missing something. Only the scan says that, to them.</p>
+<h3>December group: deck, landscapers, pool builders, hardscape, GC</h3><p class="pain">Pain line: the niche's own pain line from its section, e.g. "I'm sure you'd rather head into spring with your calendar already full than watch quote requests slow down every December."</p><div class="grid"><div class="mail"><h3>Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+<span class="ph">{Pain line}</span>
+
+With fewer quote requests coming in this month, every homeowner who lands on your website counts. We built a free tool called FlowScore that scans <span class="ph">{Company}</span>'s website in about a minute and shows where visitors may be slipping away before they reach you: how easy it is to request an estimate or book, how the site works on a phone, whether your follow-up emails reach the inbox, and more. You get the fixes in order.
+
+Want me to send you the link?</div></div><div class="mail"><h3>Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's FlowScore: <span class="ph">{link: {hardscape: flowoperations.ai/flowscore-v2/hardscapers / others: flowoperations.ai/flowscore-v2/home-services}}</span>
+
+With fewer quote requests coming in this month, every homeowner who lands on your website counts. Enter your website, and in about a minute you'll see what's working, what's leaking and what to fix first. Every fix means more of the people who already find you, and the leads we'd send you, turn into booked jobs.
+
+I'd love to get on a quick call to walk you through your results.</div></div></div><h3>Renting-leads group: roofing, HVAC, plumbing, pest control, house cleaning</h3><p class="pain">Pain line: the niche's own pain line, e.g. "I'm sure you'd rather have more customers like that than keep paying for leads four other HVAC companies got at the same time."</p><div class="grid"><div class="mail"><h3>Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+<span class="ph">{Pain line}</span>
+
+When every lead costs more, a homeowner who leaves your website without reaching you is money gone. We built a free tool called FlowScore that scans <span class="ph">{Company}</span>'s website in about a minute and shows where visitors may be slipping away before they reach you: how easy it is to request an estimate or book, how the site works on a phone, whether your follow-up emails reach the inbox, and more. You get the fixes in order.
+
+Want me to send you the link?</div></div><div class="mail"><h3>Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's FlowScore: <span class="ph">{link: flowoperations.ai/flowscore-v2/home-services}</span>
+
+When every lead costs more, a homeowner who leaves your website without reaching you is money gone. Enter your website, and in about a minute you'll see what's working, what's leaking and what to fix first. Every fix means more of the people who already find you, and the leads we'd send you, turn into booked jobs.
+
+I'd love to get on a quick call to walk you through your results.</div></div></div><h3>Commercial cleaning</h3><p class="pain">Pain line: "I'm sure you'd rather win more accounts like that than keep doing walkthroughs that end with 'we'll stay with our current cleaner.'"</p><div class="grid"><div class="mail"><h3>Email 1</h3><div class="body"><span class="ph">{Observation}</span> <span class="ph">{Reflection}</span>
+
+<span class="ph">{Pain line}</span>
+
+When the next account is the hardest part of the business, every facility manager who visits your website counts. We built a free tool called FlowScore that scans <span class="ph">{Company}</span>'s website in about a minute and shows where visitors may be slipping away before they reach you: how easy it is to request an estimate or book, how the site works on a phone, whether your follow-up emails reach the inbox, and more. You get the fixes in order.
+
+Want me to send you the link?</div></div><div class="mail"><h3>Email 2</h3><div class="body"><span class="ph">{First name}</span>, here's FlowScore: <span class="ph">{link: flowoperations.ai/flowscore-v2 (the general page; the home-services page talks about homeowners)}</span>
+
+When the next account is the hardest part of the business, every facility manager who visits your website counts. Enter your website, and in about a minute you'll see what's working, what's leaking and what to fix first. Every fix means more of the people who already find you, and the leads we'd send you, turn into booked jobs.
+
+I'd love to get on a quick call to walk you through your results.</div></div></div></section></div>
