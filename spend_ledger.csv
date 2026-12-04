@@ -27,3 +27,5 @@ date_ct,service,category,what,units,unit_label,usd,external_id
 2026-12-03,apollo,enrichment,"T16 GC Dec 4 batch: people/bulk_match owner unlocks (30+4+10+13 batched, +1 test unlock)",58,credits,1.51,apollo:2026-12-03:gc-dec4-1
 2026-12-03,apollo,credits,"hs Dec 4 batch: Apollo bulk_match unlocks (owners, 1-25 staff, verified), deduped by company/Apollo ID vs every Smartlead lead before unlocking",114,credits,2.93,apollo:2026-12-03:hs-dec4-1
 2026-12-03,Reoon,verify,"hs Dec 4 batch, free daily credits only",0,paid credits,0,reoon:2026-12-03:hs-dec4-free
+2026-12-03,Lovable,tool building,"Tool Studio fixes: visualizer pricing labels, niche tool switch-on + backfill, company-specific service tools, planner price ranges, domain-ready URLs",16.3,credits,0.00,lovable:2026-12-03:toolstudio-fixes-domain
+2026-12-03,Lovable,tool building,"Tool Studio: fill all missing copy keys, home page, missing-key test, full screen check, publish",16.488,credits,0.00,lovable:2026-12-03:toolstudio-copy-publish
