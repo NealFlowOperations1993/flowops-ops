@@ -36,3 +36,4 @@ flowopsleadgen.com, flowoperations.org and tryflowoperations.com are not listed.
 ## Honest expectations
 - SURBL ABUSE lists domains seen in unsolicited bulk email. Cold outreach is exactly what it targets, so removal may be refused or the listing may return while these domains send cold email.
 - **Most important fix on our side:** don't use a listed domain as the link domain in emails. The tool pages now load directly on brandable-toolbox-studio.lovable.app with no redirect (checked Dec 4). The planned switch of the tool links to getflowoperations.com would put a listed domain inside every follow-up. Use a clean domain that doesn't send cold email for the tools.
+- **Candidate (checked Dec 4): flowoperationsgroup.com.** Spamhaus clean (team's check.spamhaus.org screenshot), SURBL not listed (control works), no MX (doesn't send email), and its A record (185.41.148.139) is the same Lovable host the tools use. URIBL unverified (it refuses public resolvers).
