@@ -19,8 +19,8 @@ for r in gw(reqs):
     for m in h:
         if m.get('type')=='SENT' and m.get('from') in id_of: keep[r['tag']].add(id_of[m['from']])
 used=set().union(*keep.values())
-# Dec 4 (Neal): tryflowoperations.com lands in Gmail spam -> never attach its inboxes to cold campaigns.
-SPAM_INBOXES={26541855,26541869}
+# Dec 4 (Neal): inboxes that landed in Gmail spam (tryflow x2, roddy@flowopsleadgen) -> never attach to cold campaigns.
+SPAM_INBOXES={26541855,26541869,18018031}
 idle=sorted(i for i in id_of.values() if i not in used and health.get(i) and i not in SPAM_INBOXES)
 order=[k for n in ['deck','hardscape','gc','hs'] for s in ['apify','apollo'] for c in ['A','B'] for k in [f'{n}|{s}|{c}']]
 slots=max(3*len(order), len(idle)*((3*len(order)+len(idle)-1)//len(idle)))
