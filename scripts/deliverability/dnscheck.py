@@ -24,6 +24,16 @@ def bl(dom):
             elif a=='127.0.0.1': out[zone]='REFUSED(public resolver)'
             else: out[zone]='LISTED '+a
     return out
+# Each list must first prove it answers us: its official test entry has to come back listed. If not, the list is
+# 'UNVERIFIED' for every domain (Dec 4: Spamhaus DBL silently returns NXDOMAIN for dbltest.com via dns.google).
+CONTROL={'dbl.spamhaus.org':'dbltest.com','multi.surbl.org':'test.surbl.org','multi.uribl.com':'test.uribl.com'}
+WORKS={}
+for z,c in CONTROL.items():
+    st,ans=q(f'{c}.{z}','A')
+    WORKS[z]=bool(ans) and not ans[0].startswith('127.255.255') and ans[0]!='127.0.0.1'
+_bl=bl
+def bl(dom):
+    return {z:(v if WORKS[z] else 'UNVERIFIED (list refuses our resolver)') for z,v in _bl(dom).items()}
 res={};bad=[]
 for d in DOMAINS:
     _,txt=q(d,'TXT'); spf=[t for t in txt if t.startswith('v=spf1')]
@@ -39,6 +49,6 @@ for d in DOMAINS:
 for d in EXTRA:
     res[d]={'blacklists':bl(d)}; bad+= [f'{d} {z} {v}' for z,v in res[d]['blacklists'].items() if v.startswith('LISTED')]
 # controls: test.surbl.org must be listed (127.0.0.254 family), google.com must be clean
-res['_controls']={'test.surbl.org':bl('test.surbl.org')['multi.surbl.org'],'google.com':bl('google.com')}
+res['_lists_working']=WORKS
 print(json.dumps({'problems':bad,'results':res},indent=1))
 sys.exit(1 if bad else 0)
