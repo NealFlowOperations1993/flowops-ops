@@ -1,5 +1,8 @@
 # SURBL delisting request — drafted Dec 4, 2026
 
+> **HOLD — do not submit (Dec 4).** The real SURBL removal form requires (Q10) an explanation of how the site "is not advertised using unsolicited messages by all senders, including affiliates, third parties, and you", plus (Q11) a published anti-unsolicited-email policy, full headers + body of a typical message, sending IPs, and whois proof. These domains do send cold email, so we cannot truthfully answer Q10; a false answer risks a refusal that makes later requests harder. Mitigation instead: links already moved to flowoperationsgroup.com (Dec 4); measure Outlook/M365/Yahoo placement per sender domain; if the listed domains junk there, shift their share to clean or new domains (Neal's call); listings can age off once reports stop.
+
+
 **Status (checked Dec 4, 08:20 UTC via dns.google, control test.surbl.org = 127.0.0.254 OK):**
 flowoperationsteam.com, getflowoperations.com and meetflowoperations.com return 127.0.0.64 = SURBL **ABUSE** list.
 flowopsleadgen.com, flowoperations.org and tryflowoperations.com are not listed.
