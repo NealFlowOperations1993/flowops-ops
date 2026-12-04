@@ -165,6 +165,8 @@ not require 5,000/day.**
 
 - **50/50 rule (Neal, Dec 2):** every day half the sends are first emails, half follow-ups. Capacity 620/day → 19 new leads per T16 campaign (304 first emails) from Dec 4; Dec 3 = 192 + 192. Morning task trig_01CMtZNtzmaCcxmK3gc4ie9F releases exactly (first emails − T16 follow-ups due) old follow-ups that are due that day (scripts/t16/drip.py); evening task trig_01AhjeibZg67s5n33VZFZ1BN pauses anything unsent back into the queue (drip_evening.py). Daily build (9:13 AM CT) writes dec<N>/READY_day<N>_upload.json; daily upload at 3:37 PM CT.
 
+- **Inbox placement (Dec 4).** Clean Gmail seed tests: tryflowoperations.com spam 3/3, flowopsleadgen.com spam 2/2 (roddy@, john@), flowoperations.org spam 1/1 (priya@), flowoperationsteam.com inbox 1/1. neal@ + nealthakkar@tryflowoperations.com and roddy@flowopsleadgen.com are OFF cold sending (warmup on; excluded in repart.py, gateway SPAM_INBOXES and the hourly watchdog). **Open tracking is OFF on every campaign (Neal, Dec 4)**: the pixel used Smartlead's shared tracking domain (no custom_tracking_domain). Keep it off on every new campaign; judge on replies only. Seed test campaigns 4762109-4762114 (one sender each, max 10 new/day); one sender domain per seed address, never a burst to one inbox.
+
 ## SPEND CAP (Neal, Dec 2) — HARD LIMIT, applies to every session
 - **$25 per day (Central time) across EVERYTHING combined:** Apify, Apollo credits, Reoon, Lovable credits, any API or tool.
   Apollo credits count at the plan rate ($65 / 2,530 = $0.026 per credit). Prepaid credits still count.
