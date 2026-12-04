@@ -8,7 +8,8 @@
 import json,re,random,string,sys,os
 W=sys.argv[1]; batches=sys.argv[2].split(',')
 random.seed(hash(sys.argv[2])%100000+20261120)
-BASE='https://brandable-toolbox-studio.lovable.app/t/'
+import os
+BASE=os.environ.get('TOOL_BASE_URL','https://brandable-toolbox-studio.lovable.app').rstrip('/')+'/t/'  # set TOOL_BASE_URL to our own domain once it is attached
 drop=set(json.loads(sys.argv[3])) if len(sys.argv)>3 else set()
 Q='“';QE='”'
 VAR=['J','Q','J','W','J','T','J','Q','W','T']

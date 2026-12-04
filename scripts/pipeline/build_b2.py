@@ -3,7 +3,8 @@ sys.path.insert(0,'day4')
 import build_day4 as B
 random.seed(1112)
 L=json.load(open('day5/b2_leads.json'))
-BASE='https://brandable-toolbox-studio.lovable.app/t/'
+import os
+BASE=os.environ.get('TOOL_BASE_URL','https://brandable-toolbox-studio.lovable.app').rstrip('/')+'/t/'  # set TOOL_BASE_URL to our own domain once it is attached
 # deck + hardscape: approved W3 copy, no signals this round
 import os
 SDH=json.load(open('day5/sig_b2_dh.json'))
