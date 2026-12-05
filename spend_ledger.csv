@@ -48,3 +48,4 @@ date_ct,service,category,what,units,unit_label,usd,external_id
 2026-12-05,apollo,lead_unlock,"Dec 6 hardscape Apollo unlocks batch 4 (company-name keyword search, site-screened)",5,credits,0.13,apollo:2026-12-05:hardscape-dec6-4
 2026-12-05,apollo,lead_unlock,Dec 6 hardscape Apollo unlocks batch 5,2,credits,0.052,apollo:2026-12-05:hardscape-dec6-5
 2026-12-05,apollo,lead_unlock,"Dec 6 hardscape Apollo unlocks batch 6 (strong-name, no site found before unlock)",6,credits,0.156,apollo:2026-12-05:hardscape-dec6-6
+2026-12-05,apollo,credits,hardscape Apollo owner unlocks (widened rule) for 4730025/4730031,16,credits,0.416,apollo:2026-12-05:hardscape-dec6-7
