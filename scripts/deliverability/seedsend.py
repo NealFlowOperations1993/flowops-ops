@@ -42,7 +42,7 @@ def send():
     camps=sorted({c for _,_,_,c,_ in plan})
     # make sure each seed campaign is single-sender, Manila-tz, tracking off, then start it
     pre=[{'tag':f'sch{c}','method':'POST','path':f'/api/v1/campaigns/{c}/schedule','body':{'timezone':'Asia/Manila','days_of_the_week':[0,1,2,3,4,5,6],'start_hour':'00:00','end_hour':'23:59','min_time_btw_emails':3,'max_new_leads_per_day':20}} for c in camps]
-    pre+=[{'tag':f'trk{c}','method':'POST','path':f'/api/v1/campaigns/{c}/settings','body':{'track_settings':['DONT_TRACK_EMAIL_OPEN','DONT_LINK_CLICK']}} for c in camps]
+    pre+=[{'tag':f'trk{c}','method':'POST','path':f'/api/v1/campaigns/{c}/settings','body':{'track_settings':['DONT_EMAIL_OPEN','DONT_LINK_CLICK']}} for c in camps]
     out=gw(pre+reqs); bad=[x for x in out if x['status']!=200 or (x['tag'] in [p[0]['email'] for p in plan] and not (x['body'] or {}).get('total_leads'))]
     for x in bad: print('UPLOAD PROBLEM',x['tag'],str(x.get('body'))[:200])
     gw([{'tag':f's{c}','method':'POST','path':f'/api/v1/campaigns/{c}/status','body':{'status':'START'}} for c in camps])
