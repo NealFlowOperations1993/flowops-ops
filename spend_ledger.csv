@@ -29,3 +29,11 @@ date_ct,service,category,what,units,unit_label,usd,external_id
 2026-12-03,Reoon,verify,"hs Dec 4 batch, free daily credits only",0,paid credits,0,reoon:2026-12-03:hs-dec4-free
 2026-12-03,Lovable,tool building,"Tool Studio fixes: visualizer pricing labels, niche tool switch-on + backfill, company-specific service tools, planner price ranges, domain-ready URLs",16.3,credits,0.00,lovable:2026-12-03:toolstudio-fixes-domain
 2026-12-03,Lovable,tool building,"Tool Studio: fill all missing copy keys, home page, missing-key test, full screen check, publish",16.488,credits,0.00,lovable:2026-12-03:toolstudio-copy-publish
+2026-12-04,apollo,lead unlock,T16 deck|apollo Dec 5 batch round 1 (pool builders),10,credits,0.26,apollo:2026-12-04:deck-dec5-1
+2026-12-04,apollo,lead unlock,T16 deck|apollo Dec 5 batch round 2 (pool builders),5,credits,0.13,apollo:2026-12-04:deck-dec5-2
+2026-12-04,apollo,lead unlock,T16 hardscape|apollo Dec 5 batch unlocks (35 owners),35,credits,0.91,apollo:2026-12-04:hardscape-dec5-1
+2026-12-04,apollo,lead unlock,"T16 hardscape|apollo Dec 5 batch unlocks (4 owners, retaining wall/hardscape)",4,credits,0.104,apollo:2026-12-04:hardscape-dec5-2
+2026-12-04,apollo,lead unlock,"T16 hardscape|apollo Dec 5 batch unlocks (3 owners, paver/wall)",3,credits,0.078,apollo:2026-12-04:hardscape-dec5-3
+2026-12-04,apollo,lead unlock,"T16 hardscape|apollo Dec 5 batch unlocks (6 owners, hardscape)",6,credits,0.156,apollo:2026-12-04:hardscape-dec5-4
+2026-12-04,Apollo,enrichment,"T16 GC Dec 5 batch: people/bulk_match owner unlocks (batch 1, 20 records)",20,credits,0.52,apollo:2026-12-04:gc-dec5-1
+2026-12-04,Apollo,enrichment,"T16 GC Dec 5 batch: people/bulk_match owner unlocks (batch 2, 8 records)",8,credits,0.21,apollo:2026-12-04:gc-dec5-2
