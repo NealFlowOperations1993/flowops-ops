@@ -1,0 +1,51 @@
+date_ct,service,category,what,units,unit_label,usd,external_id
+2026-12-01,Apollo,enrichment,T16 day-1 Apollo unlocks,98,credits,2.52,apollo:2026-12-01
+2026-12-02,Apollo,enrichment,T16 day-2 Apollo unlocks,60,credits,1.54,apollo:2026-12-02
+2026-12-02,Reoon,verification,day-2 verification (free daily credits),70,checks,0.00,reoon:2026-12-02
+2026-12-02,Lovable,tool building,New Niches tab build,7.6,credits,0.00,lovable:2026-12-02:new-niches
+2026-12-02,Lovable,tool building,Budget tab build,10,credits,0.00,lovable:2026-12-02:budget
+2026-12-02,Apollo,enrichment,T16 day-2 extra deck unlocks (DNC replacements),4,credits,0.10,apollo:2026-12-02:extra
+2026-12-02,Apollo,enrichment,T16 day-3 (Dec 3) Apollo unlocks,86,credits,2.24,apollo:2026-12-02:day3
+2026-12-02,Apollo,enrichment,T16 day-3 extra deck unlocks (deck-named companies),16,credits,0.42,apollo:2026-12-02:day3-deck
+2026-12-02,Apollo,enrichment,T16 Dec 3 extension to 24/cell (Apollo unlocks),52,credits,1.35,apollo:2026-12-02:day3-ext
+2026-12-02,Apollo,enrichment,T16 Dec 3 extension home-services top-up,3,credits,0.08,apollo:2026-12-02:day3-ext2
+2026-12-02,Lovable,tool building,Tool Studio pest-control-estimator build,6.7,credits,0.00,lovable:2026-12-02:pest-estimator
+2026-12-02,Apollo,enrichment,T16 Dec 3 deck Apollo top-up (Neal filter),7,credits,0.18,apollo:2026-12-02:day3-deck2
+2026-12-02,Apollo,enrichment,T16 Dec 3 deck|apollo landscaper/pool top-up,6,credits,0.16,apollo:2026-12-02:day3-lp
+2026-12-02,Apollo,enrichment,T16 Dec 3 deck|apollo landscaper/pool replacements for fence-first leads,3,credits,0.08,apollo:2026-12-02:day3-lp2
+2026-12-03,Lovable,tool building,Tool Studio roofing-estimator build,5.2,credits,0.00,lovable:2026-12-03:roofing-estimator
+2026-12-03,Lovable,tool building,Tool Studio backyard visualizer: pool/spa/planting/lawn/trees,1.9,credits,0.00,lovable:2026-12-03:visualizer-pool-planting
+2026-12-03,apollo,lead unlock,T16 deck|apollo top-up for Dec 3 extension (landscapers + pool builders),20,credits,0.52,apollo:2026-12-03:deck-ext-bulkmatch-20
+2026-12-03,apollo,lead unlock,T16 hardscape|apollo extension for Dec 3 304-send (12 owner unlocks),12,credits,0.31,apollo:2026-12-03:t16-hardscape-ext
+2026-12-03,apollo,lead unlock,T16 gc|apollo extension for Dec 3 304-send (17 owner unlocks),17,credits,0.44,apollo:2026-12-03:gc-ext-dec3
+2026-12-03,apollo,lead unlock,T16 hs|apollo extension for Dec 3 304-send (18 owner unlocks),18,credits,0.46,apollo:2026-12-03:hs-ext-dec3
+2026-12-03,apollo,lead unlock,T16 deck|apollo Dec 4 batch round 1 (pool builders + landscapers + deck-named),50,credits,1.3,apollo:2026-12-03:deck-dec4-1
+2026-12-03,apollo,lead unlock,T16 deck|apollo Dec 4 batch round 2 (pool builders + landscapers),27,credits,0.7,apollo:2026-12-03:deck-dec4-2
+2026-12-03,apollo,leads,Apollo unlocks hardscape owners batch 1 (Dec 4 build),52,credits,1.35,apollo:2026-12-03:hardscape-dec4-1
+2026-12-03,apollo,leads,Apollo unlocks hardscape owners batch 2 (Dec 4 build),28,credits,0.73,apollo:2026-12-03:hardscape-dec4-2
+2026-12-03,apollo,leads,Apollo unlocks hardscape owners batch 3 (Dec 4 build),10,credits,0.26,apollo:2026-12-03:hardscape-dec4-3
+2026-12-03,apollo,enrichment,"T16 GC Dec 4 batch: people/bulk_match owner unlocks (30+4+10+13 batched, +1 test unlock)",58,credits,1.51,apollo:2026-12-03:gc-dec4-1
+2026-12-03,apollo,credits,"hs Dec 4 batch: Apollo bulk_match unlocks (owners, 1-25 staff, verified), deduped by company/Apollo ID vs every Smartlead lead before unlocking",114,credits,2.93,apollo:2026-12-03:hs-dec4-1
+2026-12-03,Reoon,verify,"hs Dec 4 batch, free daily credits only",0,paid credits,0,reoon:2026-12-03:hs-dec4-free
+2026-12-03,Lovable,tool building,"Tool Studio fixes: visualizer pricing labels, niche tool switch-on + backfill, company-specific service tools, planner price ranges, domain-ready URLs",16.3,credits,0.00,lovable:2026-12-03:toolstudio-fixes-domain
+2026-12-03,Lovable,tool building,"Tool Studio: fill all missing copy keys, home page, missing-key test, full screen check, publish",16.488,credits,0.00,lovable:2026-12-03:toolstudio-copy-publish
+2026-12-04,apollo,lead unlock,T16 deck|apollo Dec 5 batch round 1 (pool builders),10,credits,0.26,apollo:2026-12-04:deck-dec5-1
+2026-12-04,apollo,lead unlock,T16 deck|apollo Dec 5 batch round 2 (pool builders),5,credits,0.13,apollo:2026-12-04:deck-dec5-2
+2026-12-04,apollo,lead unlock,T16 hardscape|apollo Dec 5 batch unlocks (35 owners),35,credits,0.91,apollo:2026-12-04:hardscape-dec5-1
+2026-12-04,apollo,lead unlock,"T16 hardscape|apollo Dec 5 batch unlocks (4 owners, retaining wall/hardscape)",4,credits,0.104,apollo:2026-12-04:hardscape-dec5-2
+2026-12-04,apollo,lead unlock,"T16 hardscape|apollo Dec 5 batch unlocks (3 owners, paver/wall)",3,credits,0.078,apollo:2026-12-04:hardscape-dec5-3
+2026-12-04,apollo,lead unlock,"T16 hardscape|apollo Dec 5 batch unlocks (6 owners, hardscape)",6,credits,0.156,apollo:2026-12-04:hardscape-dec5-4
+2026-12-04,Apollo,enrichment,"T16 GC Dec 5 batch: people/bulk_match owner unlocks (batch 1, 20 records)",20,credits,0.52,apollo:2026-12-04:gc-dec5-1
+2026-12-04,Apollo,enrichment,"T16 GC Dec 5 batch: people/bulk_match owner unlocks (batch 2, 8 records)",8,credits,0.21,apollo:2026-12-04:gc-dec5-2
+2026-12-04,apollo,lead unlock,"T16 deck|apollo Dec 6 batch: people/bulk_match owner unlocks (28 landscape, 9 pool, 3 deck-named; deduped by company first)",40,credits,1.04,apollo:2026-12-04:deck-dec6-1
+2026-12-04,apollo,lead_unlock,"Dec 6 hardscape Apollo owner unlocks batch 1 (owner titles, 1-25 staff, verified)",32,credits,0.832,apollo:2026-12-04:hardscape-dec6-1
+2026-12-04,apollo,lead_unlock,Dec 6 hardscape Apollo owner unlocks batch 2,16,credits,0.416,apollo:2026-12-04:hardscape-dec6-2
+2026-12-04,Apollo,enrichment,"T16 GC Dec 6 batch: people/bulk_match owner unlocks (batch 1, 31 records)",31,credits,0.81,apollo:2026-12-04:gc-dec6-1
+2026-12-04,Apollo,enrichment,"T16 GC Dec 6 batch: people/bulk_match owner unlocks (batch 2, 7 records)",7,credits,0.18,apollo:2026-12-04:gc-dec6-2
+2026-12-04,apollo,lead unlock,T16 hs|apollo Dec 6 batch unlocks round 1 (18 owners),18,credits,0.468,apollo:2026-12-04:hs-dec6-1
+2026-12-04,apollo,lead unlock,"T16 hs|apollo Dec 6 batch unlocks round 2 (19 owners, name-matched)",19,credits,0.494,apollo:2026-12-04:hs-dec6-2
+2026-12-05,apollo,lead_unlock,Dec 6 hardscape Apollo unlocks batch 3 (site-screened before unlock),17,credits,0.442,apollo:2026-12-05:hardscape-dec6-3
+2026-12-05,apollo,lead_unlock,"Dec 6 hardscape Apollo unlocks batch 4 (company-name keyword search, site-screened)",5,credits,0.13,apollo:2026-12-05:hardscape-dec6-4
+2026-12-05,apollo,lead_unlock,Dec 6 hardscape Apollo unlocks batch 5,2,credits,0.052,apollo:2026-12-05:hardscape-dec6-5
+2026-12-05,apollo,lead_unlock,"Dec 6 hardscape Apollo unlocks batch 6 (strong-name, no site found before unlock)",6,credits,0.156,apollo:2026-12-05:hardscape-dec6-6
+2026-12-05,apollo,credits,hardscape Apollo owner unlocks (widened rule) for 4730025/4730031,16,credits,0.416,apollo:2026-12-05:hardscape-dec6-7
