@@ -44,3 +44,7 @@ date_ct,service,category,what,units,unit_label,usd,external_id
 2026-12-04,Apollo,enrichment,"T16 GC Dec 6 batch: people/bulk_match owner unlocks (batch 2, 7 records)",7,credits,0.18,apollo:2026-12-04:gc-dec6-2
 2026-12-04,apollo,lead unlock,T16 hs|apollo Dec 6 batch unlocks round 1 (18 owners),18,credits,0.468,apollo:2026-12-04:hs-dec6-1
 2026-12-04,apollo,lead unlock,"T16 hs|apollo Dec 6 batch unlocks round 2 (19 owners, name-matched)",19,credits,0.494,apollo:2026-12-04:hs-dec6-2
+2026-12-05,apollo,lead_unlock,Dec 6 hardscape Apollo unlocks batch 3 (site-screened before unlock),17,credits,0.442,apollo:2026-12-05:hardscape-dec6-3
+2026-12-05,apollo,lead_unlock,"Dec 6 hardscape Apollo unlocks batch 4 (company-name keyword search, site-screened)",5,credits,0.13,apollo:2026-12-05:hardscape-dec6-4
+2026-12-05,apollo,lead_unlock,Dec 6 hardscape Apollo unlocks batch 5,2,credits,0.052,apollo:2026-12-05:hardscape-dec6-5
+2026-12-05,apollo,lead_unlock,"Dec 6 hardscape Apollo unlocks batch 6 (strong-name, no site found before unlock)",6,credits,0.156,apollo:2026-12-05:hardscape-dec6-6
